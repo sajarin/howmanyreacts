@@ -1,0 +1,1196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>how many reacts | npm package size analyzer</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><defs><pattern id='d' patternUnits='userSpaceOnUse' width='4' height='4'><rect width='2' height='2' fill='%2361dafb'/><rect x='2' y='2' width='2' height='2' fill='%2361dafb'/><rect x='2' width='2' height='2' fill='%232d9ac2'/><rect y='2' width='2' height='2' fill='%232d9ac2'/></pattern></defs><circle cx='8' cy='8' r='8' fill='url(%23d)'/></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preload" href="https://fonts.gstatic.com/s/instrumentserif/v4/jizBRFtNs2ka5fXjeivQ4LroWlx-2zIZj1bIkNo.woff2" as="font" type="font/woff2" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif&display=swap" rel="stylesheet">
+  <style>
+    * { box-sizing: border-box; }
+    html, body { overflow-x: hidden; }
+    body {
+      font-family: monospace;
+      background: #d8dce3;
+      background-image:
+        linear-gradient(rgba(0,0,0,.03) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(0,0,0,.03) 1px, transparent 1px);
+      background-size: 20px 20px;
+      min-height: 100vh;
+      display: flex;
+      align-items: flex-start;
+      justify-content: center;
+      padding-top: 10vh;
+      margin: 0;
+      padding-bottom: 80px;
+    }
+    .box {
+      text-align: center;
+      max-width: 360px;
+      padding: 0 16px;
+      width: 100%;
+      overflow: visible;
+    }
+    h1 {
+      font-family: 'Instrument Serif', Georgia, serif;
+      color: #3a3a3a;
+      font-size: 28px;
+      font-weight: normal;
+      font-style: italic;
+      margin-bottom: 24px;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .info-icon {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 16px;
+      height: 16px;
+      border-radius: 50%;
+      border: 1px solid #aaa;
+      color: #888;
+      font-size: 11px;
+      font-family: Georgia, serif;
+      font-style: normal;
+      cursor: default;
+      position: relative;
+      flex-shrink: 0;
+    }
+    .info-icon:hover { border-color: #666; color: #666; }
+    .info-tooltip {
+      display: none;
+      position: absolute;
+      top: calc(100% + 8px);
+      left: 50%;
+      transform: translateX(-50%);
+      background: #333;
+      color: #fff;
+      padding: 10px 14px;
+      border-radius: 6px;
+      font-size: 11px;
+      font-family: monospace;
+      font-style: normal;
+      line-height: 1.5;
+      width: 260px;
+      text-align: left;
+      z-index: 100;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.25);
+    }
+    .info-tooltip strong { color: #61dafb; }
+    .info-icon:hover .info-tooltip { display: block; }
+    .info-icon:hover::before {
+      content: '';
+      position: absolute;
+      top: calc(100% + 2px);
+      left: 50%;
+      transform: translateX(-50%);
+      border: 6px solid transparent;
+      border-bottom-color: #333;
+    }
+    .search {
+      position: relative;
+      display: inline-flex;
+      align-items: center;
+      background: #fff;
+      border: 1px solid #bbb;
+      border-radius: 6px;
+      padding: 12px 16px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+    }
+    .search:focus-within {
+      border-color: #61dafb;
+      box-shadow: 0 2px 12px rgba(97,218,251,0.2);
+    }
+    .search.loading {
+      opacity: 0.7;
+    }
+    .is { color: #888; margin-right: 8px; }
+    input {
+      border: none;
+      outline: none;
+      background: transparent;
+      font-family: monospace;
+      font-size: 14px;
+      width: 200px;
+    }
+    input::placeholder { color: #aaa; }
+    .enter-hint {
+      font-size: 11px;
+      color: #bbb;
+      margin-left: 4px;
+      opacity: 0;
+      transition: opacity 0.15s;
+    }
+    .search:focus-within .enter-hint { opacity: 1; }
+    .search.loading .enter-hint { opacity: 0; }
+
+    .suggestions {
+      position: absolute;
+      top: 100%;
+      left: 0;
+      right: 0;
+      background: #fff;
+      border: 1px solid #ddd;
+      border-top: none;
+      border-radius: 0 0 6px 6px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      display: none;
+      z-index: 50;
+      max-height: 240px;
+      overflow-y: auto;
+    }
+    .suggestions.show { display: block; }
+    .suggestion {
+      padding: 10px 16px;
+      cursor: pointer;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #f0f0f0;
+    }
+    .suggestion:last-child { border-bottom: none; }
+    .suggestion:hover, .suggestion.selected { background: #f5f5f5; }
+    .suggestion-name { font-weight: 500; color: #333; }
+    .suggestion-version { font-size: 11px; color: #888; }
+    .suggestion-desc {
+      font-size: 11px;
+      color: #666;
+      margin-top: 2px;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      max-width: 280px;
+    }
+    .suggestion-left { flex: 1; min-width: 0; text-align: left; }
+    .no-results {
+      padding: 12px 16px;
+      color: #888;
+      font-size: 12px;
+      text-align: center;
+    }
+
+    .result { margin-top: 32px; display: none; }
+    .result.show { display: block; }
+    .pkg-name { font-size: 13px; color: #666; margin-bottom: 4px; }
+    .pkg-name span { color: #999; font-size: 11px; }
+    .reacts { font-size: 48px; font-weight: bold; color: #3a3a3a; line-height: 1.1; }
+    .reacts-label { font-size: 14px; color: #888; margin-top: 2px; }
+
+    #viz { margin: 24px auto; display: flex; justify-content: center; position: relative; }
+    canvas { display: block; image-rendering: pixelated; cursor: default; }
+    .viz-tooltip {
+      position: absolute;
+      background: #fff;
+      color: #3a3a3a;
+      padding: 4px 8px;
+      font-size: 11px;
+      white-space: nowrap;
+      pointer-events: none;
+      opacity: 0;
+      transition: opacity 0.15s;
+      z-index: 10;
+      border: 1px solid #ccc;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+    }
+    .viz-tooltip.show { opacity: 1; }
+    .viz-tooltip .react-color { color: #0099cc; font-weight: 600; }
+    .viz-tooltip-text {
+      display: block;
+    }
+
+    .loading-msg {
+      margin-top: 32px;
+      color: #888;
+      font-size: 13px;
+    }
+    .skeleton { margin-top: 32px; text-align: center; }
+    .skeleton-number {
+      font-size: 48px;
+      font-weight: bold;
+      color: #bbb;
+      line-height: 1.1;
+      font-variant-numeric: tabular-nums;
+    }
+    .skeleton-label {
+      font-size: 14px;
+      color: #ccc;
+      margin-top: 2px;
+      margin-bottom: 20px;
+    }
+    .loading-viz {
+      height: 140px;
+      width: 140px;
+      margin: 0 auto;
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .loading-ring {
+      position: absolute;
+      border-radius: 50%;
+      border: 2px solid transparent;
+    }
+    .loading-ring-1 {
+      width: 100%;
+      height: 100%;
+      border-top-color: #61dafb;
+      border-right-color: #61dafb;
+      animation: spin 1.2s linear infinite;
+    }
+    .loading-ring-2 {
+      width: 75%;
+      height: 75%;
+      border-bottom-color: #999;
+      border-left-color: #999;
+      animation: spin 1.8s linear infinite reverse;
+    }
+    .loading-ring-3 {
+      width: 50%;
+      height: 50%;
+      border-top-color: #ccc;
+      animation: spin 2.4s linear infinite;
+    }
+    .loading-center {
+      width: 20%;
+      height: 20%;
+      background: #61dafb;
+      border-radius: 50%;
+      animation: pulse-center 1.5s ease-in-out infinite;
+    }
+    .loading-stage {
+      color: #888;
+      font-size: 13px;
+      margin: 20px 0 0;
+      text-align: center;
+      letter-spacing: 0.5px;
+    }
+    .loading-dots::after {
+      content: '';
+      animation: dots 1.5s steps(4) infinite;
+    }
+    @keyframes spin {
+      to { transform: rotate(360deg); }
+    }
+    @keyframes pulse-center {
+      0%, 100% { transform: scale(1); opacity: 1; }
+      50% { transform: scale(0.8); opacity: 0.6; }
+    }
+    @keyframes dots {
+      0% { content: ''; }
+      25% { content: '.'; }
+      50% { content: '..'; }
+      75% { content: '...'; }
+    }
+    .size-info {
+      font-size: 12px;
+      color: #888;
+      margin-top: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0;
+    }
+    .size-ticker {
+      position: relative;
+      display: inline-block;
+      width: 105px;
+      height: 1.2em;
+      overflow: visible;
+    }
+    .ticker-item {
+      position: absolute;
+      left: 0;
+      right: 0;
+      text-align: center;
+      white-space: nowrap;
+      opacity: 0;
+      transform: translateY(8px);
+      transition: opacity 0.4s ease, transform 0.4s ease;
+    }
+    .ticker-item.active {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    .ticker-item.exit {
+      opacity: 0;
+      transform: translateY(-8px);
+    }
+    .size-static {
+      white-space: nowrap;
+      margin-left: 6px;
+    }
+    .error-msg {
+      margin-top: 32px;
+      color: #c0392b;
+      font-size: 13px;
+    }
+
+        .insight-bar {
+      background: #fff;
+      border: 1px solid #ddd;
+      border-radius: 6px;
+      padding: 10px 12px;
+      margin-top: 12px;
+      font-size: 12px;
+      color: #555;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      overflow: hidden;
+    }
+    .tree-icon {
+      position: relative;
+      display: inline-flex;
+      margin-left: 4px;
+    }
+    .tree-icon:hover::after {
+      content: attr(data-tooltip);
+      position: absolute;
+      bottom: 100%;
+      left: 50%;
+      transform: translateX(-50%);
+      background: #333;
+      color: #fff;
+      padding: 4px 8px;
+      border-radius: 4px;
+      font-size: 11px;
+      white-space: nowrap;
+      margin-bottom: 4px;
+    }
+    .tree-icon.good { color: #2d6a4f; }
+    .tree-icon.warn { color: #c0392b; }
+    .insight-text { flex: 1; color: #333; white-space: nowrap; }
+    .insight-text strong { white-space: nowrap; }
+    .insight-action {
+      font-size: 11px;
+      color: #61dafb;
+      cursor: pointer;
+      white-space: nowrap;
+      padding: 6px 10px;
+      border-radius: 4px;
+      transition: background 0.15s;
+      flex-shrink: 0;
+    }
+    .insight-action:hover { background: rgba(97,218,251,0.1); }
+
+    .detail { display: none; margin-top: 16px; text-align: left; }
+    .detail.show { display: block; }
+    .detail-card {
+      background: #fff;
+      border: 1px solid #ddd;
+      border-radius: 6px;
+      overflow: hidden;
+    }
+
+    .export-table { width: 100%; font-size: 12px; border-collapse: collapse; }
+    .export-table th {
+      text-align: left;
+      padding: 10px 12px;
+      background: #f8f8f8;
+      border-bottom: 1px solid #eee;
+      font-weight: 500;
+      color: #666;
+    }
+    .export-table th:last-child { text-align: right; }
+    .export-table td {
+      padding: 8px 12px;
+      border-bottom: 1px solid #f0f0f0;
+      color: #444;
+    }
+    .export-table td:first-child {
+      max-width: 200px;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+    .export-table tr:last-child td { border-bottom: none; }
+    .export-table td:last-child { text-align: right; color: #888; }
+    .export-table tr:hover { background: #fafafa; }
+    .export-size { font-variant-numeric: tabular-nums; white-space: nowrap; }
+    .export-bar-cell { width: 80px; }
+    .mini-bar { height: 4px; background: #eee; border-radius: 2px; overflow: hidden; }
+    .mini-bar-fill { height: 100%; background: #61dafb; border-radius: 2px; }
+
+    .table-footer {
+      padding: 8px 12px;
+      font-size: 11px;
+      color: #888;
+      background: #f8f8f8;
+      border-top: 1px solid #eee;
+      display: flex;
+      justify-content: space-between;
+    }
+    .table-footer a { color: #61dafb; text-decoration: none; cursor: pointer; }
+    .table-footer a:hover { text-decoration: underline; }
+
+    .modal-overlay {
+      display: none;
+      position: fixed;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background: rgba(0,0,0,0.5);
+      z-index: 100;
+      align-items: center;
+      justify-content: center;
+      overscroll-behavior: contain;
+      overflow: hidden;
+    }
+    .modal-overlay.show { display: flex; }
+    .modal {
+      background: #fff;
+      border-radius: 8px;
+      max-width: 500px;
+      max-height: 80vh;
+      width: 90%;
+      overflow: hidden;
+      box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+    }
+    .modal-header {
+      padding: 16px;
+      border-bottom: 1px solid #eee;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .modal-header h3 { margin: 0; font-size: 14px; font-weight: 600; color: #333; }
+    .modal-close {
+      background: none;
+      border: none;
+      font-size: 18px;
+      cursor: pointer;
+      color: #999;
+      padding: 4px 8px;
+    }
+    .modal-close:hover { color: #333; }
+    .modal-body { overflow-y: auto; max-height: calc(80vh - 120px); padding-bottom: 8px; overscroll-behavior: contain; }
+    .modal-search { padding: 12px 16px; border-bottom: 1px solid #eee; }
+    .modal-search input {
+      width: 100%;
+      padding: 8px 12px;
+      border: 1px solid #ddd;
+      border-radius: 4px;
+      font-family: monospace;
+      font-size: 12px;
+    }
+    .modal-search input:focus { outline: none; border-color: #61dafb; }
+    .modal .export-table { font-size: 11px; }
+    .modal .export-table td, .modal .export-table th { padding: 6px 12px; }
+
+    footer {
+      position: fixed;
+      bottom: 20px;
+      left: 50%;
+      transform: translateX(-50%);
+      font-size: 11px;
+      color: #666;
+      background: rgba(216, 220, 227, 0.95);
+      padding: 6px 14px;
+      border-radius: 6px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      white-space: nowrap;
+    }
+    footer a { color: #666; text-decoration: none; }
+    footer a:hover { text-decoration: underline; }
+    .gh { opacity: 0.5; display: flex; }
+    .gh:hover { opacity: 0.8; }
+
+    html.modal-open, html.modal-open body {
+      overflow: hidden !important;
+      height: 100%;
+      position: fixed;
+      width: 100%;
+    }
+  </style>
+</head>
+<body>
+  <div class="box">
+    <h1>how many reacts <span class="info-icon">?<span class="info-tooltip">One <strong>React</strong> = 2.9 KB. Every package is bundled, minified, and Brotli compressed. Use this to estimate bundle impact before adding a dependency.</span></span></h1>
+
+    <div class="search" id="searchBox">
+      <span class="is">is:</span>
+      <input id="pkg" value="" placeholder="package name" autocomplete="off" autofocus />
+      <span class="enter-hint" id="enterHint">↵</span>
+      <div class="suggestions" id="suggestions"></div>
+    </div>
+
+    <div class="loading-msg" id="loading" style="display:none">Analyzing...</div>
+    <div class="error-msg" id="error" style="display:none"></div>
+
+    <div class="result" id="result">
+      <div class="reacts" id="reactsNum">—</div>
+      <div class="reacts-label">reacts</div>
+      <div id="viz"></div>
+      <div class="pkg-name" id="pkgName"></div>
+      <div class="size-info">
+        <span class="size-ticker">
+          <span class="ticker-item active" id="sizeBytes"></span>
+          <span class="ticker-item" id="dlTime"></span>
+        </span>
+        <span class="size-static"> · <span id="exportCount"></span> exports</span>
+        <span class="tree-icon" id="treeIcon"></span>
+      </div>
+
+      <div class="insight-bar">
+        <span class="insight-text" id="insightText"></span>
+        <span class="insight-action" id="showDetail">See exports →</span>
+      </div>
+
+      <div class="detail" id="detail">
+        <div class="detail-card">
+          <table class="export-table">
+            <thead>
+              <tr>
+                <th>Export</th>
+                <th class="export-bar-cell"></th>
+                <th>Size</th>
+              </tr>
+            </thead>
+            <tbody id="exportsTbody"></tbody>
+          </table>
+          <div class="table-footer">
+            <span id="exportsCount"></span>
+            <a id="showAllLink">Show all</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal-overlay" id="allExportsModal">
+    <div class="modal">
+      <div class="modal-header">
+        <h3 id="modalTitle">All exports</h3>
+        <button class="modal-close" data-close>&times;</button>
+      </div>
+      <div class="modal-search">
+        <input type="text" placeholder="Filter exports..." id="exportFilter" />
+      </div>
+      <div class="modal-body">
+        <table class="export-table">
+          <thead>
+            <tr>
+              <th>Export</th>
+              <th class="export-bar-cell"></th>
+              <th>Size</th>
+            </tr>
+          </thead>
+          <tbody id="allExportsTbody"></tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <a href="https://github.com/sajarin/howmanyreacts" target="_blank" class="gh" title="View source on GitHub">
+      <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
+    </a>
+    <span>powered by <a href="https://github.com/sajarin/camelcost" target="_blank">camelcost</a> · made by <a href="https://sajarin.com" target="_blank">sajarin</a></span>
+  </footer>
+
+  <script>
+    const REACT_SIZE = 2867; // React's production brotli size in bytes (~2.9 KB)
+    const API_BASE = '/api';
+    const NPM_SEARCH = 'https://registry.npmjs.org/-/v1/search';
+
+    let currentData = null;
+    let debounceTimer = null;
+    let searchTimer = null;
+    let suggestions = [];
+    let selectedIndex = -1;
+    let tickerInterval = null;
+    let loadingInterval = null;
+    const LOADING_STAGES = ['Installing...', 'Bundling...', 'Compressing...', 'Almost there...'];
+
+    // localStorage cache with 24h TTL
+    const CACHE_KEY = 'hmr_cache';
+    const CACHE_TTL = 24 * 60 * 60 * 1000;
+    const cache = (() => {
+      try {
+        const stored = localStorage.getItem(CACHE_KEY);
+        if (stored) {
+          const { data, ts } = JSON.parse(stored);
+          if (Date.now() - ts < CACHE_TTL) return data;
+        }
+      } catch {}
+      return {};
+    })();
+    function saveCache() {
+      try { localStorage.setItem(CACHE_KEY, JSON.stringify({ data: cache, ts: Date.now() })); } catch {}
+    }
+
+    // Cmd+K / Ctrl+K to focus search
+    document.addEventListener('keydown', e => {
+      if ((e.metaKey || e.ctrlKey) && e.key === 'k') {
+        e.preventDefault();
+        $('#pkg').focus();
+        $('#pkg').select();
+      }
+    });
+
+    const $ = (sel) => document.querySelector(sel);
+    const $$ = (sel) => document.querySelectorAll(sel);
+
+    function formatBytes(bytes) {
+      if (bytes < 1000) return `${bytes} B`;
+      if (bytes < 10000) return `${(bytes / 1000).toFixed(2)} KB`;
+      return `${(bytes / 1000).toFixed(1)} KB`;
+    }
+
+    function showLoading() {
+      if (tickerInterval) { clearInterval(tickerInterval); tickerInterval = null; }
+      if (loadingInterval) { clearInterval(loadingInterval); loadingInterval = null; }
+
+      $('#loading').innerHTML = `
+        <div class="skeleton">
+          <div class="loading-viz">
+            <div class="loading-ring loading-ring-1"></div>
+            <div class="loading-ring loading-ring-2"></div>
+            <div class="loading-ring loading-ring-3"></div>
+            <div class="loading-center"></div>
+          </div>
+          <div class="loading-stage"><span class="loading-dots">${LOADING_STAGES[0]}</span></div>
+        </div>`;
+      $('#loading').style.display = 'block';
+      $('#error').style.display = 'none';
+      $('#result').classList.remove('show');
+      $('#searchBox').classList.add('loading');
+
+      // Cycle through loading stages
+      let stageIdx = 0;
+      loadingInterval = setInterval(() => {
+        stageIdx = Math.min(stageIdx + 1, LOADING_STAGES.length - 1);
+        const stageEl = $('.loading-stage');
+        if (stageEl) stageEl.innerHTML = `<span class="loading-dots">${LOADING_STAGES[stageIdx]}</span>`;
+      }, 2500);
+    }
+
+    function showError(msg) {
+      if (loadingInterval) { clearInterval(loadingInterval); loadingInterval = null; }
+      $('#loading').style.display = 'none';
+      $('#error').style.display = 'block';
+      $('#error').textContent = msg;
+      $('#result').classList.remove('show');
+      $('#searchBox').classList.remove('loading');
+    }
+
+    function showResult(data, fromCache = false) {
+      if (loadingInterval) { clearInterval(loadingInterval); loadingInterval = null; }
+      currentData = data;
+      $('#loading').style.display = 'none';
+      $('#error').style.display = 'none';
+      $('#result').classList.add('show');
+      $('#searchBox').classList.remove('loading');
+
+      const reacts = (data.size / REACT_SIZE).toFixed(2);
+      $('#reactsNum').textContent = reacts;
+      $('#pkgName').innerHTML = `${data.package} <span>${data.version}</span>`;
+      $('#sizeBytes').textContent = `${formatBytes(data.size)} brotli`;
+      $('#dlTime').textContent = `~${Math.max(0.1, data.size / 50000).toFixed(1)}s on 3G`;
+      $('#exportCount').textContent = data.exports === 0 ? 'bundled' : data.exports;
+
+      // Start ticker animation
+      if (tickerInterval) clearInterval(tickerInterval);
+      const items = $$('.ticker-item');
+      items[0].classList.add('active');
+      items[0].classList.remove('exit');
+      items[1].classList.remove('active', 'exit');
+      let tickerIdx = 0;
+      tickerInterval = setInterval(() => {
+        items[tickerIdx].classList.remove('active');
+        items[tickerIdx].classList.add('exit');
+        tickerIdx = (tickerIdx + 1) % 2;
+        items[tickerIdx].classList.remove('exit');
+        items[tickerIdx].classList.add('active');
+      }, 5000);
+
+      // Tree icon
+      const treeIcon = $('#treeIcon');
+      const insightText = $('#insightText');
+      const palmTree = '<svg xmlns="http://www.w3.org/2000/svg" width="11" height="11" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"><path d="M13 8c0-2.76-2.46-5-5.5-5S2 5.24 2 8h2l1-1 1 1h4"/><path d="M13 7.14A5.82 5.82 0 0 1 16.5 6c3.04 0 5.5 2.24 5.5 5h-3l-1-1-1 1h-3"/><path d="M5.89 9.71c-2.15 2.15-2.3 5.47-.35 7.43l4.24-4.25.7-.7.71-.71 2.12-2.12c-1.95-1.96-5.27-1.8-7.42.35"/><path d="M11 15.5c.5 2.5-.17 4.5-1 6.5h4c2-5.5-.5-12-1-14"/></svg>';
+      if (data.treeShakeable && data.exportSizes.length > 0) {
+        const smallest = data.exportSizes[0];
+        treeIcon.className = 'tree-icon good';
+        treeIcon.innerHTML = palmTree;
+        treeIcon.dataset.tooltip = 'Tree-shakeable';
+        insightText.innerHTML = `Smallest export is <strong>${formatBytes(smallest.size)}</strong>`;
+      } else {
+        treeIcon.className = 'tree-icon warn';
+        treeIcon.innerHTML = palmTree;
+        treeIcon.dataset.tooltip = 'Not tree-shakeable';
+        insightText.innerHTML = `Every import costs <strong>~${formatBytes(data.size)}</strong>`;
+      }
+
+      // Exports table (show first 7)
+      renderExportsPreview(data);
+
+      // Visualization
+      drawDither(parseFloat(reacts), data.package);
+
+      // Hide detail panel
+      $('#detail').classList.remove('show');
+      $('#showDetail').textContent = 'See exports →';
+    }
+
+    function renderExportsPreview(data) {
+      const tbody = $('#exportsTbody');
+      const exportSizes = data.exportSizes || [];
+      const preview = exportSizes.slice(0, 7);
+
+      if (preview.length === 0) {
+        tbody.innerHTML = `
+          <tr>
+            <td colspan="3" style="text-align:right;color:#888;padding:16px;white-space:normal;max-width:none;">
+              ${data.treeShakeable
+                ? 'No export size data available'
+                : (data.exports === 0
+                    ? 'Package uses CommonJS or has native dependencies'
+                    : 'Not tree-shakeable — every import includes the full bundle')}
+            </td>
+          </tr>
+        `;
+        $('#exportsCount').textContent = data.exports === 0 ? 'Bundled (no tree-shaking)' : `${data.exports} exports (bundled)`;
+        return;
+      }
+
+      tbody.innerHTML = preview.map(exp => {
+        const pct = (exp.size / data.size) * 100;
+        return `
+          <tr>
+            <td>${exp.name}</td>
+            <td><div class="mini-bar"><div class="mini-bar-fill" style="width:${Math.min(pct, 100)}%"></div></div></td>
+            <td class="export-size">${formatBytes(exp.size)}</td>
+          </tr>
+        `;
+      }).join('');
+
+      const total = data.exports || exportSizes.length;
+      $('#exportsCount').textContent = `${preview.length} of ${total} exports`;
+      $('#showAllLink').textContent = exportSizes.length > preview.length ? `Show all ${exportSizes.length}` : 'Show all';
+    }
+
+    function renderAllExports(filter = '') {
+      if (!currentData) return;
+      const exportSizes = currentData.exportSizes || [];
+      const filtered = exportSizes.filter(e =>
+        e.name.toLowerCase().includes(filter.toLowerCase())
+      );
+
+      if (filtered.length === 0) {
+        $('#allExportsTbody').innerHTML = `
+          <tr>
+            <td colspan="3" style="text-align:right;color:#888;padding:24px;white-space:normal;max-width:none;">
+              ${exportSizes.length === 0
+                ? (currentData.treeShakeable ? 'No export size data' : 'Not tree-shakeable')
+                : 'No matches found'}
+            </td>
+          </tr>
+        `;
+        return;
+      }
+
+      $('#allExportsTbody').innerHTML = filtered.map(exp => {
+        const pct = (exp.size / currentData.size) * 100;
+        return `
+          <tr>
+            <td>${exp.name}</td>
+            <td><div class="mini-bar"><div class="mini-bar-fill" style="width:${Math.min(pct, 100)}%"></div></div></td>
+            <td class="export-size">${formatBytes(exp.size)}</td>
+          </tr>
+        `;
+      }).join('');
+    }
+
+    // Visualization
+    function drawDither(reacts, packageName) {
+      const viz = $('#viz');
+      viz.innerHTML = '';
+      const canvas = document.createElement('canvas');
+      const baseSize = 60;
+      // For packages smaller than React, use a fixed size (1 React worth)
+      // For larger packages, scale up as before
+      const effectiveReacts = Math.max(reacts, 1);
+      const size = Math.floor(baseSize + Math.sqrt(effectiveReacts) * 25);
+      canvas.width = canvas.height = size;
+      canvas.style.width = canvas.style.height = size * 2 + 'px';
+      viz.appendChild(canvas);
+      const ctx = canvas.getContext('2d');
+
+      // Determine if package is smaller than React
+      const packageSmallerThanReact = reacts < 1;
+
+      // Create tooltip
+      const tooltip = document.createElement('div');
+      tooltip.className = 'viz-tooltip';
+      viz.appendChild(tooltip);
+
+      const cx = size / 2, cy = size / 2;
+      const radius = size * 0.48;
+
+      const img = [];
+      for (let y = 0; y < size; y++) {
+        img[y] = [];
+        for (let x = 0; x < size; x++) {
+          const dx = x - cx, dy = y - cy;
+          const dist = Math.sqrt(dx * dx + dy * dy);
+          img[y][x] = dist < radius ? Math.max(0, 0.15 + (dist / radius) * 0.7) : 1;
+        }
+      }
+
+      for (let y = 0; y < size; y++) {
+        for (let x = 0; x < size; x++) {
+          const old = img[y][x];
+          const val = old < 0.5 ? 0 : 1;
+          img[y][x] = val;
+          const err = (old - val) / 8;
+          if (x + 1 < size) img[y][x + 1] += err;
+          if (x + 2 < size) img[y][x + 2] += err;
+          if (y + 1 < size) {
+            if (x > 0) img[y + 1][x - 1] += err;
+            img[y + 1][x] += err;
+            if (x + 1 < size) img[y + 1][x + 1] += err;
+          }
+          if (y + 2 < size) img[y + 2][x] += err;
+        }
+      }
+
+      const imgData = ctx.createImageData(size, size);
+
+      // Calculate inner portion radius
+      let innerRadius;
+      if (packageSmallerThanReact) {
+        // Package is smaller: outer = React (gray), inner = package (blue)
+        innerRadius = radius * Math.sqrt(reacts); // reacts is the portion
+      } else {
+        // Package is larger: outer = package (gray), inner = React (blue)
+        innerRadius = radius * Math.sqrt(1 / reacts);
+      }
+
+      for (let y = 0; y < size; y++) {
+        for (let x = 0; x < size; x++) {
+          const i = (y * size + x) * 4;
+          const dx = x - cx, dy = y - cy;
+          const dist = Math.sqrt(dx * dx + dy * dy);
+          const isInner = dist < innerRadius;
+
+          if (img[y][x] === 0) {
+            if (packageSmallerThanReact) {
+              // Package smaller: inner = dark (package), outer = blue (React)
+              if (isInner) {
+                imgData.data[i] = 58; imgData.data[i+1] = 58; imgData.data[i+2] = 58;
+              } else {
+                imgData.data[i] = 97; imgData.data[i+1] = 218; imgData.data[i+2] = 251;
+              }
+            } else {
+              // Package larger: inner = blue (React), outer = dark (package)
+              if (isInner) {
+                imgData.data[i] = 97; imgData.data[i+1] = 218; imgData.data[i+2] = 251;
+              } else {
+                imgData.data[i] = 58; imgData.data[i+1] = 58; imgData.data[i+2] = 58;
+              }
+            }
+            imgData.data[i+3] = 255;
+          }
+        }
+      }
+      ctx.putImageData(imgData, 0, 0);
+
+      // Hover detection for inner portion
+      const displaySize = size * 2;
+      const displayCx = displaySize / 2;
+      const displayCy = displaySize / 2;
+      const displayInnerRadius = innerRadius * 2;
+
+      canvas.addEventListener('mousemove', (e) => {
+        const rect = canvas.getBoundingClientRect();
+        const x = e.clientX - rect.left;
+        const y = e.clientY - rect.top;
+        const dx = x - displayCx;
+        const dy = y - displayCy;
+        const dist = Math.sqrt(dx * dx + dy * dy);
+
+        if (dist < displayInnerRadius) {
+          const vizRect = viz.getBoundingClientRect();
+          tooltip.style.left = (e.clientX - vizRect.left + 12) + 'px';
+          tooltip.style.top = (e.clientY - vizRect.top - 12) + 'px';
+          if (packageSmallerThanReact) {
+            tooltip.innerHTML = `<span class="viz-tooltip-text">this is <strong>${packageName}</strong></span>`;
+          } else {
+            tooltip.innerHTML = '<span class="viz-tooltip-text">this is <span class="react-color">react</span> (2.9 KB)</span>';
+          }
+          tooltip.classList.add('show');
+          canvas.style.cursor = 'pointer';
+        } else {
+          tooltip.classList.remove('show');
+          canvas.style.cursor = 'default';
+        }
+      });
+
+      canvas.addEventListener('mouseleave', () => {
+        tooltip.classList.remove('show');
+        canvas.style.cursor = 'default';
+      });
+    }
+
+    // Search suggestions
+    async function searchPackages(query) {
+      if (!query || query.length < 2) {
+        hideSuggestions();
+        return;
+      }
+      try {
+        const res = await fetch(`${NPM_SEARCH}?text=${encodeURIComponent(query)}&size=8`);
+        const data = await res.json();
+        suggestions = data.objects || [];
+        renderSuggestions(query);
+      } catch (e) {
+        console.error('Search failed:', e);
+        hideSuggestions();
+      }
+    }
+
+    function renderSuggestions(query) {
+      const el = $('#suggestions');
+      if (suggestions.length === 0) {
+        el.innerHTML = `<div class="no-results">No packages found</div>`;
+        el.classList.add('show');
+        return;
+      }
+
+      el.innerHTML = suggestions.map((s, i) => {
+        const pkg = s.package;
+        return `
+          <div class="suggestion${i === selectedIndex ? ' selected' : ''}" data-name="${pkg.name}" data-index="${i}">
+            <div class="suggestion-left">
+              <div class="suggestion-name">${highlightMatch(pkg.name, query)}</div>
+              ${pkg.description ? `<div class="suggestion-desc">${pkg.description}</div>` : ''}
+            </div>
+            <span class="suggestion-version">${pkg.version}</span>
+          </div>
+        `;
+      }).join('');
+      el.classList.add('show');
+
+      // Click handlers
+      el.querySelectorAll('.suggestion').forEach(item => {
+        item.addEventListener('click', () => selectSuggestion(item.dataset.name));
+      });
+    }
+
+    function highlightMatch(text, query) {
+      const idx = text.toLowerCase().indexOf(query.toLowerCase());
+      if (idx === -1) return text;
+      return text.slice(0, idx) + '<strong>' + text.slice(idx, idx + query.length) + '</strong>' + text.slice(idx + query.length);
+    }
+
+    function hideSuggestions() {
+      $('#suggestions').classList.remove('show');
+      suggestions = [];
+      selectedIndex = -1;
+    }
+
+    function selectSuggestion(name) {
+      clearTimeout(searchTimer);
+      $('#pkg').value = name;
+      hideSuggestions();
+      $('#pkg').blur();
+      analyze(name);
+    }
+
+    // Event listeners
+    $('#pkg').addEventListener('input', (e) => {
+      clearTimeout(searchTimer);
+      const val = e.target.value.trim();
+      if (val.length >= 2) {
+        searchTimer = setTimeout(() => searchPackages(val), 150);
+      } else {
+        hideSuggestions();
+      }
+    });
+
+    $('#pkg').addEventListener('keydown', (e) => {
+      const suggestionsEl = $('#suggestions');
+      const isOpen = suggestionsEl.classList.contains('show');
+
+      if (e.key === 'ArrowDown' && isOpen) {
+        e.preventDefault();
+        selectedIndex = Math.min(selectedIndex + 1, suggestions.length - 1);
+        renderSuggestions($('#pkg').value);
+      } else if (e.key === 'ArrowUp' && isOpen) {
+        e.preventDefault();
+        selectedIndex = Math.max(selectedIndex - 1, -1);
+        renderSuggestions($('#pkg').value);
+      } else if (e.key === 'Enter') {
+        e.preventDefault();
+        clearTimeout(searchTimer);
+        if (isOpen && selectedIndex >= 0 && suggestions[selectedIndex]) {
+          selectSuggestion(suggestions[selectedIndex].package.name);
+        } else {
+          hideSuggestions();
+          $('#pkg').blur();
+          const val = $('#pkg').value.trim();
+          if (val) analyze(val);
+        }
+      } else if (e.key === 'Escape') {
+        hideSuggestions();
+      }
+    });
+
+    $('#pkg').addEventListener('blur', () => {
+      // Delay to allow click on suggestion
+      setTimeout(hideSuggestions, 150);
+    });
+
+    $('#pkg').addEventListener('focus', () => {
+      const val = $('#pkg').value.trim();
+      if (val.length >= 2 && suggestions.length > 0) {
+        $('#suggestions').classList.add('show');
+      }
+    });
+
+    let detailVisible = false;
+    $('#showDetail').addEventListener('click', () => {
+      detailVisible = !detailVisible;
+      $('#detail').classList.toggle('show', detailVisible);
+      $('#showDetail').textContent = detailVisible ? 'Hide ←' : 'See exports →';
+    });
+
+    $('#showAllLink').addEventListener('click', (e) => {
+      e.preventDefault();
+      if (!currentData) return;
+      const sizeCount = (currentData.exportSizes || []).length;
+      const total = currentData.exports || sizeCount;
+      const subtitle = sizeCount < total ? ` (${sizeCount} of ${total} have size data)` : '';
+      $('#modalTitle').textContent = `Exports from ${currentData.package}${subtitle}`;
+      renderAllExports();
+      $('#allExportsModal').classList.add('show');
+      document.documentElement.classList.add('modal-open');
+      $('#exportFilter').value = '';
+      $('#exportFilter').focus();
+    });
+
+    $('#exportFilter').addEventListener('input', (e) => {
+      renderAllExports(e.target.value);
+    });
+
+    $$('.modal-overlay').forEach(overlay => {
+      overlay.addEventListener('click', (e) => {
+        if (e.target === overlay) {
+          overlay.classList.remove('show');
+          document.documentElement.classList.remove('modal-open');
+        }
+      });
+    });
+
+    $$('[data-close]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        btn.closest('.modal-overlay').classList.remove('show');
+        document.documentElement.classList.remove('modal-open');
+      });
+    });
+
+    // URL routing - supports /is/package and /is/package@version
+    function getPackageFromUrl() {
+      const path = location.pathname;
+      // Check for /is/:package pattern
+      const isMatch = path.match(/^\/is\/(.+)$/);
+      if (isMatch) {
+        return decodeURIComponent(isMatch[1]);
+      }
+      // Fall back to ?p= query param
+      const params = new URLSearchParams(location.search);
+      return params.get('p');
+    }
+
+    function updateUrl(packageName) {
+      // Encode but preserve @ symbol (safe in URL paths, looks better)
+      const encoded = encodeURIComponent(packageName).replace(/%40/g, '@');
+      const newUrl = `/is/${encoded}`;
+      history.replaceState(null, '', newUrl);
+    }
+
+    async function analyze(packageName) {
+      if (!packageName.trim()) return;
+      updateUrl(packageName);
+
+      const cached = cache[packageName];
+
+      // Show cached results immediately if available
+      if (cached) {
+        showResult(cached, true); // true = from cache
+        // Refresh in background (but don't show loading)
+        fetchFresh(packageName, cached);
+        return;
+      }
+
+      showLoading();
+
+      try {
+        const res = await fetch(`${API_BASE}/analyze/${encodeURIComponent(packageName)}`);
+        const data = await res.json();
+
+        if (!res.ok || data.error) {
+          showError(parseError(data.error, packageName));
+          return;
+        }
+
+        cache[packageName] = data;
+        saveCache();
+        showResult(data);
+      } catch (e) {
+        showError('Failed to connect. Check your internet connection.');
+      }
+    }
+
+    async function fetchFresh(packageName, cached) {
+      try {
+        const res = await fetch(`${API_BASE}/analyze/${encodeURIComponent(packageName)}`);
+        const data = await res.json();
+        if (res.ok && !data.error) {
+          // Only update if data changed
+          if (JSON.stringify(data) !== JSON.stringify(cached)) {
+            cache[packageName] = data;
+            saveCache();
+            // Only update UI if still viewing this package
+            if ($('#pkg').value === packageName) {
+              showResult(data);
+            }
+          }
+        }
+      } catch {}
+    }
+
+    function parseError(error, packageName) {
+      if (!error) return 'Something went wrong. Try again.';
+      const e = error.toLowerCase();
+      if (e.includes('not found') || e.includes('404') || e.includes('doesn\'t exist')) {
+        return `Package "${packageName}" not found on npm`;
+      }
+      if (e.includes('native') || e.includes('gyp') || e.includes('binary')) {
+        return 'This package requires native modules and can\'t be analyzed';
+      }
+      if (e.includes('timeout') || e.includes('timed out')) {
+        return 'Analysis timed out. This package may be too large.';
+      }
+      if (e.includes('private')) {
+        return 'This is a private package';
+      }
+      return error;
+    }
+
+    // Init from URL
+    const initialPkg = getPackageFromUrl();
+    if (initialPkg) {
+      $('#pkg').value = initialPkg;
+      analyze(initialPkg);
+    }
+  </script>
+</body>
+</html>

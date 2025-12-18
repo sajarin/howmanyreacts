@@ -1,0 +1,20 @@
+{application, hmr_api,
+ [{description, "How Many Reacts API"},
+  {vsn, "0.1.0"},
+  {registered, []},
+  {mod, {hmr_api_app, []}},
+  {applications,
+   [kernel,
+    stdlib,
+    lfe,
+    cowboy,
+    jsx
+   ]},
+  {env, [
+    {port, 8080},
+    {camelcost_path, "/tmp/hmr-v2/camelcost/src/port.js"}
+  ]},
+  {modules, []},
+  {licenses, ["MIT"]},
+  {links, []}
+ ]}.

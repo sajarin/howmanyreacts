@@ -1,0 +1,170 @@
+{
+  "webpack": {
+    "error": "[plugin json] ../../camelcost-97946-1765916662648/node_modules/webpack/schemas/WebpackOptions.json: Could not parse JSON file",
+    "time": "2025-12-16T20:24:23.893Z"
+  },
+  "yeoman-generator": {
+    "error": "../../camelcost-97946-1765916665076/node_modules/read-pkg/index.js (6:8): \"toPath\" is not exported by \"../../camelcost-97946-1765916665076/node_modules/read-pkg/node_modules/unicorn-magic/default.js\", imported by \"../../camelcost-97946-1765916665076/node_modules/read-pkg/index.js\".",
+    "time": "2025-12-16T20:24:27.516Z"
+  },
+  "gulp": {
+    "error": "../../camelcost-97946-1765917154116/node_modules/fsevents/fsevents.node (1:0): Unexpected character '�' (Note that you need plugins to import files that are not JavaScript)",
+    "time": "2025-12-16T20:32:34.881Z"
+  },
+  "webpack-dev-server": {
+    "error": "../../camelcost-97946-1765917197721/node_modules/fsevents/fsevents.node (1:0): Unexpected character '�' (Note that you need plugins to import files that are not JavaScript)",
+    "time": "2025-12-16T20:33:19.495Z"
+  },
+  "jest": {
+    "error": "../../camelcost-97946-1765917529555/node_modules/fsevents/fsevents.node (1:0): Unexpected character '�' (Note that you need plugins to import files that are not JavaScript)",
+    "time": "2025-12-16T20:38:51.650Z"
+  },
+  "del": {
+    "error": "../../camelcost-97946-1765917619618/node_modules/globby/ignore.js (8:8): \"toPath\" is not exported by \"../../camelcost-97946-1765917619618/node_modules/unicorn-magic/default.js\", imported by \"../../camelcost-97946-1765917619618/node_modules/globby/ignore.js\".",
+    "time": "2025-12-16T20:40:20.039Z"
+  },
+  "babel-preset-react-app": {
+    "error": "Expected ',', got 'production' in /private/tmp/camelcost-97946-1765917621578/node_modules/babel-plugin-transform-react-remove-prop-types/lib/index.js",
+    "time": "2025-12-16T20:40:22.273Z"
+  },
+  "execa": {
+    "error": "../../camelcost-97946-1765917623167/node_modules/npm-run-path/index.js (4:8): \"toPath\" is not exported by \"../../camelcost-97946-1765917623167/node_modules/unicorn-magic/default.js\", imported by \"../../camelcost-97946-1765917623167/node_modules/npm-run-path/index.js\".",
+    "time": "2025-12-16T20:40:23.531Z"
+  },
+  "jsdom": {
+    "error": "../../camelcost-97946-1765917625243/node_modules/cssstyle/lib/generated/properties.js (4759:0): Unexpected token `.`. Expected ... , *,  (, [, :, , ?, = or an identifier",
+    "time": "2025-12-16T20:40:28.231Z"
+  },
+  "fsevents": {
+    "error": "../../camelcost-97946-1765917637401/node_modules/fsevents/fsevents.node (1:0): Unexpected character '�' (Note that you need plugins to import files that are not JavaScript)",
+    "time": "2025-12-16T20:40:37.436Z"
+  },
+  "normalize.css": {
+    "error": "../../camelcost-97946-1765918494981/node_modules/normalize.css/normalize.css (11:5): Expected ';', '}' or <eof> (Note that you need plugins to import files that are not JavaScript)",
+    "time": "2025-12-16T20:54:55.359Z"
+  },
+  "webpack-cli": {
+    "error": "Expected ',', got 'production' in /private/tmp/camelcost-97946-1765918499494/node_modules/webpack-cli/lib/webpack-cli.js",
+    "time": "2025-12-16T20:55:00.406Z"
+  },
+  "browser-sync": {
+    "error": "../../camelcost-97946-1765918505354/node_modules/fsevents/fsevents.node (1:0): Unexpected character '�' (Note that you need plugins to import files that are not JavaScript)",
+    "time": "2025-12-16T20:55:07.107Z"
+  },
+  "ts-loader": {
+    "error": "[plugin json] ../../camelcost-97946-1765918511987/node_modules/webpack/schemas/WebpackOptions.json: Could not parse JSON file",
+    "time": "2025-12-16T20:55:13.458Z"
+  },
+  "rollup": {
+    "error": "../../camelcost-97946-1765918515590/node_modules/fsevents/fsevents.node (1:0): Unexpected character '�' (Note that you need plugins to import files that are not JavaScript)",
+    "time": "2025-12-16T20:55:16.068Z"
+  },
+  "nodemon": {
+    "error": "../../camelcost-97946-1765918516871/node_modules/fsevents/fsevents.node (1:0): Unexpected character '�' (Note that you need plugins to import files that are not JavaScript)",
+    "time": "2025-12-16T20:55:17.461Z"
+  },
+  "vue-loader": {
+    "error": "[plugin json] ../../camelcost-97946-1765918527853/node_modules/webpack/schemas/WebpackOptions.json: Could not parse JSON file",
+    "time": "2025-12-16T20:55:29.765Z"
+  },
+  "react-native": {
+    "error": "Expected 'from', got 'typeOf' in /private/tmp/camelcost-97946-1765918544855/node_modules/react-native/index.js",
+    "time": "2025-12-16T20:55:46.412Z"
+  },
+  "workbox-webpack-plugin": {
+    "error": "[plugin json] ../../camelcost-97946-1765918546412/node_modules/webpack/schemas/WebpackOptions.json: Could not parse JSON file",
+    "time": "2025-12-16T20:55:49.388Z"
+  },
+  "restify": {
+    "error": "../../camelcost-97946-1765918763654/node_modules/formidable/lib/incoming_form.js (1:19): Illegal reassignment of import \"commonjsRequire\" in \"../../camelcost-97946-1765918763654/node_modules/formidable/lib/incoming_form.js\".",
+    "time": "2025-12-16T20:59:25.413Z"
+  },
+  "find-up": {
+    "error": "../../camelcost-97946-1765918771049/node_modules/find-up/index.js (4:8): \"toPath\" is not exported by \"../../camelcost-97946-1765918771049/node_modules/unicorn-magic/default.js\", imported by \"../../camelcost-97946-1765918771049/node_modules/find-up/index.js\".",
+    "time": "2025-12-16T20:59:31.127Z"
+  },
+  "next": {
+    "error": "Unexpected token `production`. Expected identifier in /private/tmp/camelcost-97946-1765918771127/node_modules/next/dist/compiled/webpack/bundle5.js",
+    "time": "2025-12-16T20:59:37.885Z"
+  },
+  "commander-plus": {
+    "error": "../../camelcost-97946-1765918785044/node_modules/keypress/index.js (312:30): Legacy octal escape is not permitted in strict mode",
+    "time": "2025-12-16T20:59:45.266Z"
+  },
+  "svg-sprite": {
+    "error": "../../camelcost-97946-1765918785266/node_modules/@resvg/resvg-js-darwin-arm64/resvgjs.darwin-arm64.node (1:0): Unexpected character '�' (Note that you need plugins to import files that are not JavaScript)",
+    "time": "2025-12-16T20:59:47.150Z"
+  },
+  "vue-property-decorator": {
+    "error": "../../camelcost-97946-1765918787748/node_modules/vue-class-component/dist/vue-class-component.esm.js (6:7): \"default\" is not exported by \"../../camelcost-97946-1765918787748/node_modules/vue/dist/vue.runtime.esm-bundler.js\", imported by \"../../camelcost-97946-1765918787748/node_modules/vue-class-component/dist/vue-class-component.esm.js\".",
+    "time": "2025-12-16T20:59:48.159Z"
+  },
+  "lerna": {
+    "error": "../../camelcost-97946-1765918788160/node_modules/@nx/nx-darwin-arm64/nx.darwin-arm64.node (1:0): Unexpected character '�' (Note that you need plugins to import files that are not JavaScript)",
+    "time": "2025-12-16T21:00:03.837Z"
+  },
+  "vuepress": {
+    "error": "[plugin json] ../../camelcost-97946-1765918812858/node_modules/webpack/schemas/WebpackOptions.json: Could not parse JSON file",
+    "time": "2025-12-16T21:00:17.176Z"
+  },
+  "gulp-imagemin": {
+    "error": "../../camelcost-97946-1765918817176/node_modules/globby/ignore.js (8:8): \"toPath\" is not exported by \"../../camelcost-97946-1765918817176/node_modules/unicorn-magic/default.js\", imported by \"../../camelcost-97946-1765918817176/node_modules/globby/ignore.js\".",
+    "time": "2025-12-16T21:00:18.058Z"
+  },
+  "cpy": {
+    "error": "../../camelcost-97946-1765918818235/node_modules/globby/ignore.js (8:8): \"toPath\" is not exported by \"../../camelcost-97946-1765918818235/node_modules/unicorn-magic/default.js\", imported by \"../../camelcost-97946-1765918818235/node_modules/globby/ignore.js\".",
+    "time": "2025-12-16T21:00:18.701Z"
+  },
+  "unzip": {
+    "error": "../../camelcost-97946-1765918818701/node_modules/fstream/lib/writer.js (16:17): Legacy octal escape is not permitted in strict mode",
+    "time": "2025-12-16T21:00:19.240Z"
+  },
+  "imagemin": {
+    "error": "../../camelcost-97946-1765919433337/node_modules/globby/ignore.js (8:8): \"toPath\" is not exported by \"../../camelcost-97946-1765919433337/node_modules/unicorn-magic/default.js\", imported by \"../../camelcost-97946-1765919433337/node_modules/globby/ignore.js\".",
+    "time": "2025-12-16T21:10:34.157Z"
+  },
+  "moment-locales-webpack-plugin": {
+    "error": "[plugin json] ../../camelcost-97946-1765919465864/node_modules/webpack/schemas/WebpackOptions.json: Could not parse JSON file",
+    "time": "2025-12-16T21:11:07.675Z"
+  },
+  "commander-plugin-autocomplete": {
+    "error": "Command failed: bun add commander-plugin-autocomplete --ignore-scripts 2>/dev/null",
+    "time": "2025-12-16T21:11:07.849Z"
+  },
+  "jest-cli": {
+    "error": "../../camelcost-97946-1765919467849/node_modules/fsevents/fsevents.node (1:0): Unexpected character '�' (Note that you need plugins to import files that are not JavaScript)",
+    "time": "2025-12-16T21:11:09.940Z"
+  },
+  "commander-spawnargs": {
+    "error": "Command failed: bun add commander-spawnargs --ignore-scripts 2>/dev/null",
+    "time": "2025-12-16T21:11:17.751Z"
+  },
+  "uuid-parser": {
+    "error": "Command failed: bun add uuid-parser --ignore-scripts 2>/dev/null",
+    "time": "2025-12-16T21:11:34.523Z"
+  },
+  "nan-packager": {
+    "error": "Command failed: bun add nan-packager --ignore-scripts 2>/dev/null",
+    "time": "2025-12-16T21:16:46.944Z"
+  },
+  "astro": {
+    "error": "Unexpected token `production`. Expected identifier in /private/tmp/camelcost-97946-1765919834968/node_modules/vite/dist/node/chunks/dep-D4NMHUTW.js",
+    "time": "2025-12-16T21:17:19.612Z"
+  },
+  "vite": {
+    "error": "Unexpected token `production`. Expected identifier in /private/tmp/camelcost-97946-1765919839612/node_modules/vite/dist/node/chunks/config.js",
+    "time": "2025-12-16T21:17:19.994Z"
+  },
+  "prisma": {
+    "error": "Could not load /private/tmp/camelcost-97946-1765919839994/node_modules/prisma/build/types.js: ENOENT: no such file or directory, open '/private/tmp/camelcost-97946-1765919839994/node_modules/prisma/build/types.js'",
+    "time": "2025-12-16T21:17:25.321Z"
+  },
+  "@swc/core": {
+    "error": "../../camelcost-97946-1765919845321/node_modules/@swc/core-darwin-arm64/swc.darwin-arm64.node (1:0): Unexpected character '�' (Note that you need plugins to import files that are not JavaScript)",
+    "time": "2025-12-16T21:17:28.458Z"
+  },
+  "@playwright/test": {
+    "error": "../../camelcost-97946-1765919885619/node_modules/fsevents/fsevents.node (1:0): Unexpected character '�' (Note that you need plugins to import files that are not JavaScript)",
+    "time": "2025-12-16T21:18:11.037Z"
+  }
+}

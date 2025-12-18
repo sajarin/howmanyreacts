@@ -8,7 +8,7 @@
          (static-dir (filename:join priv-dir "static"))
          (index-file (filename:join static-dir "index.html"))
          (dispatch (cowboy_router:compile
-                    (list (tuple '_ (list (tuple #"/api/analyze/:package" 'hmr_api_handler '())
+                    (list (tuple '_ (list (tuple #"/api/analyze/[...]" 'hmr_api_handler '())
                                           (tuple #"/api" 'hmr_api_handler '())
                                           (tuple #"/health" 'hmr_api_health_handler '())
                                           (tuple #"/is/[...]" 'cowboy_static (tuple 'file index-file))

@@ -52,29 +52,32 @@
        'ok))))
 
 (defun handle-analyze (req)
-  (let ((package (cowboy_req:binding 'package req #"")))
-    (if (=:= package #"")
+  (let ((path-info (cowboy_req:path_info req)))
+    ;; path_info is a list of path segments after /api/analyze/
+    ;; e.g., ["@agentic", "hacker-news"] or ["lodash"]
+    (if (=:= path-info '())
       (reply-json req 400 `#m(#"error" #"Missing package name"))
-      ;; Validate package name first
-      (case (validate-package-name package)
-        (`#(error ,reason)
-         (reply-json req 400 `#m(#"error" ,reason)))
-        ('ok
-         ;; Check if we have a cached latest version
-         (let ((latest-key (binary-concat package #":latest")))
-           (case (hmr_api_cache:get latest-key)
-             (`#(ok ,version)
-              ;; We know the latest version, check versioned cache
-              (let ((versioned-key (binary-concat package #"@" version)))
-                (case (hmr_api_cache:get versioned-key)
-                  (`#(ok ,cached)
-                   (reply-json req 200 cached))
-                  (`#(error ,_)
-                   ;; Version cache miss (shouldn't happen), re-analyze
-                   (analyze-and-cache req package)))))
-             (`#(error ,_)
-              ;; Don't know latest version, analyze
-              (analyze-and-cache req package)))))))))
+      (let ((package (list_to_binary (string:join (lists:map #'binary_to_list/1 path-info) "/"))))
+        ;; Validate package name first
+        (case (validate-package-name package)
+          (`#(error ,reason)
+           (reply-json req 400 `#m(#"error" ,reason)))
+          ('ok
+           ;; Check if we have a cached latest version
+           (let ((latest-key (binary-concat package #":latest")))
+             (case (hmr_api_cache:get latest-key)
+               (`#(ok ,version)
+                ;; We know the latest version, check versioned cache
+                (let ((versioned-key (binary-concat package #"@" version)))
+                  (case (hmr_api_cache:get versioned-key)
+                    (`#(ok ,cached)
+                     (reply-json req 200 cached))
+                    (`#(error ,_)
+                     ;; Version cache miss (shouldn't happen), re-analyze
+                     (analyze-and-cache req package)))))
+               (`#(error ,_)
+                ;; Don't know latest version, analyze
+                (analyze-and-cache req package))))))))))
 
 (defun analyze-and-cache (req package)
   (io:format "Analyzing ~s~n" `(,package))

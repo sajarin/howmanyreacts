@@ -35,6 +35,31 @@
        (reply-json req 429 `#m(#"error" #"Rate limit exceeded"
                                #"retry_after" ,retry-after))))))
 
+;; Packages known to cause OOM or timeout issues (very large bundles)
+;; Also includes packages with non-JS imports (SVG, CSS modules) that can't be analyzed
+(defun blocked-packages ()
+  '(#"@cloudscape-design/components"
+    #"@aws-amplify/ui-react"
+    #"@mui/material"
+    #"@chakra-ui/react"
+    #"antd"
+    #"@ant-design/icons"
+    #"aws-sdk"
+    #"firebase"
+    #"@google-cloud/storage"
+    #"three"
+    #"@tensorflow/tfjs"
+    #"pdf-lib"
+    #"pdfjs-dist"
+    #"monaco-editor"
+    #"@angular/core"
+    #"@angular/material"
+    ;; Backstage packages have SVG imports that can't be bundled
+    #"@backstage/core-components"
+    #"@backstage/core-plugin-api"
+    #"@backstage/plugin-catalog"
+    #"@incident-io/backstage"))
+
 ;; Validate package name (defense in depth - also validated in camelcost)
 (defun validate-package-name (package)
   (let ((pkg-str (binary_to_list package)))
@@ -50,6 +75,10 @@
        #(error #"Invalid package name format"))
       ('true
        'ok))))
+
+(defun is-blocked-package (package)
+  "Check if package is known to cause OOM/timeout"
+  (lists:member package (blocked-packages)))
 
 (defun handle-analyze (req)
   (let ((path-info (cowboy_req:path_info req)))
@@ -80,21 +109,27 @@
                 (analyze-and-cache req package))))))))))
 
 (defun analyze-and-cache (req package)
-  (io:format "Analyzing ~s~n" `(,package))
-  (case (hmr_api_camelcost:analyze (binary_to_list package))
-    (`#(ok ,data)
-     ;; Get version from result
-     (let* ((version (maps:get #"version" data #"unknown"))
-            (versioned-key (binary-concat package #"@" version))
-            (latest-key (binary-concat package #":latest")))
-       ;; Cache with version key (permanent)
-       (hmr_api_cache:store versioned-key data)
-       ;; Update latest pointer
-       (hmr_api_cache:store latest-key version)
-       (reply-json req 200 data)))
-    (`#(error ,error)
-     (reply-json req 500 `#m(#"error" ,(list_to_binary error)
-                             #"package" ,package)))))
+  ;; Check if this package is blocked (too large for real-time analysis)
+  (case (is-blocked-package package)
+    ('true
+     (reply-json req 400 `#m(#"error" #"Package too large to analyze in real-time. Try a smaller package or check back later."
+                             #"package" ,package)))
+    ('false
+     (io:format "Analyzing ~s~n" `(,package))
+     (case (hmr_api_camelcost:analyze (binary_to_list package))
+       (`#(ok ,data)
+        ;; Get version from result
+        (let* ((version (maps:get #"version" data #"unknown"))
+               (versioned-key (binary-concat package #"@" version))
+               (latest-key (binary-concat package #":latest")))
+          ;; Cache with version key (permanent)
+          (hmr_api_cache:store versioned-key data)
+          ;; Update latest pointer
+          (hmr_api_cache:store latest-key version)
+          (reply-json req 200 data)))
+       (`#(error ,error)
+        (reply-json req 500 `#m(#"error" ,(list_to_binary error)
+                                #"package" ,package)))))))
 
 (defun binary-concat (a b)
   (erlang:iolist_to_binary `(,a ,b)))

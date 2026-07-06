@@ -1,6 +1,6 @@
 {application, hmr_api,
  [{description, "How Many Reacts API"},
-  {vsn, "0.1.0"},
+  {vsn, "0.1.1"},
   {registered, []},
   {mod, {hmr_api_app, []}},
   {applications,

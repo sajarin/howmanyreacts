@@ -166,5 +166,2333 @@
   "@playwright/test": {
     "error": "../../camelcost-97946-1765919885619/node_modules/fsevents/fsevents.node (1:0): Unexpected character '�' (Note that you need plugins to import files that are not JavaScript)",
     "time": "2025-12-16T21:18:11.037Z"
+  },
+  "@react-navigation/native": {
+    "error": "Expected 'from', got 'typeOf' in /private/tmp/camelcost-84375-1766081446188/node_modules/react-native/index.js",
+    "time": "2025-12-18T18:10:54.523Z"
+  },
+  "@react-native/virtualized-lists": {
+    "error": "Expected 'from', got 'typeOf' in /private/tmp/camelcost-84375-1766081457284/node_modules/@react-native/virtualized-lists/index.js",
+    "time": "2025-12-18T18:10:59.399Z"
+  },
+  "react-native-worklets": {
+    "error": "Expected 'from', got 'typeOf' in /private/tmp/camelcost-84375-1766081470971/node_modules/react-native/index.js",
+    "time": "2025-12-18T18:11:13.170Z"
+  },
+  "@react-router/serve": {
+    "error": "spawnSync /bin/sh ETIMEDOUT",
+    "time": "2025-12-18T18:12:35.637Z"
+  },
+  "react-router-config": {
+    "error": "../../../../../../private/tmp/camelcost-84375-1766081556468/node_modules/react-router-config/esm/react-router-config.js (1:28): \"Switch\" is not exported by \"../../../../../../private/tmp/camelcost-84375-1766081556468/node_modules/react-router/dist/development/index.mjs\", imported by \"../../../../../../private/tmp/camelcost-84375-1766081556468/node_modules/react-router-config/esm/react-router-config.js\".",
+    "time": "2025-12-18T18:12:36.857Z"
+  },
+  "@react-router/dev": {
+    "error": "spawnSync /bin/sh ETIMEDOUT",
+    "time": "2025-12-18T18:13:36.699Z"
+  },
+  "react-router-bootstrap": {
+    "error": "spawnSync /bin/sh ETIMEDOUT",
+    "time": "2025-12-18T18:14:42.741Z"
+  },
+  "react-native-react-query-devtools": {
+    "error": "Expected 'from', got 'typeOf' in /private/tmp/camelcost-84375-1766081742100/node_modules/react-native/index.js",
+    "time": "2025-12-18T18:15:43.739Z"
+  },
+  "react-query-native-devtools": {
+    "error": "Expected 'from', got 'typeOf' in /private/tmp/camelcost-84375-1766081744558/node_modules/react-native/index.js",
+    "time": "2025-12-18T18:15:45.778Z"
+  },
+  "@suspensive/react-query": {
+    "error": "../../../../../../private/tmp/camelcost-84375-1766081747165/node_modules/@suspensive/react-query-4/dist/QueriesHydration-BvU3699s.mjs (4:9): \"Hydrate\" is not exported by \"../../../../../../private/tmp/camelcost-84375-1766081747165/node_modules/@tanstack/react-query/build/modern/index.js\", imported by \"../../../../../../private/tmp/camelcost-84375-1766081747165/node_modules/@suspensive/react-query-4/dist/QueriesHydration-BvU3699s.mjs\".",
+    "time": "2025-12-18T18:15:48.210Z"
+  },
+  "@react-buoy/react-query": {
+    "error": "Expected 'from', got 'typeOf' in /private/tmp/camelcost-84375-1766081748663/node_modules/react-native/index.js",
+    "time": "2025-12-18T18:15:51.209Z"
+  },
+  "vuex-persist": {
+    "error": "spawnSync /bin/sh ETIMEDOUT",
+    "time": "2025-12-18T18:17:43.697Z"
+  },
+  "vuex-router-sync": {
+    "error": "spawnSync /bin/sh ETIMEDOUT",
+    "time": "2025-12-18T18:18:44.240Z"
+  },
+  "@vuex-orm/core": {
+    "error": "spawnSync /bin/sh ETIMEDOUT",
+    "time": "2025-12-18T18:19:44.246Z"
+  },
+  "@vitest/ui": {
+    "error": "Expected ')', got 'production' in /private/tmp/camelcost-84375-1766082008075/node_modules/vitest/dist/chunks/index.456_DGfR.js",
+    "time": "2025-12-18T18:20:09.030Z"
+  },
+  "@vitest/browser": {
+    "error": "Expected ')', got 'production' in /private/tmp/camelcost-84375-1766082010916/node_modules/vitest/dist/chunks/index.456_DGfR.js",
+    "time": "2025-12-18T18:20:12.246Z"
+  },
+  "@vitest/browser-playwright": {
+    "error": "Expected ')', got 'production' in /private/tmp/camelcost-84375-1766082027800/node_modules/vitest/dist/chunks/index.456_DGfR.js",
+    "time": "2025-12-18T18:20:29.753Z"
+  },
+  "@nx/vitest": {
+    "error": "../../../../../../private/tmp/camelcost-84375-1766082029814/node_modules/@nx/nx-darwin-arm64/nx.darwin-arm64.node (1:0): Unexpected character '�' (Note that you need plugins to import files that are not JavaScript)",
+    "time": "2025-12-18T18:20:43.507Z"
+  },
+  "@next/swc-linux-x64-gnu": {
+    "error": "ENOENT: no such file or directory, open '/tmp/camelcost-84375-1766082043572/node_modules/@next/swc-linux-x64-gnu/package.json'",
+    "time": "2025-12-18T18:20:44.087Z"
+  },
+  "@next/swc-linux-x64-musl": {
+    "error": "ENOENT: no such file or directory, open '/tmp/camelcost-84375-1766082044086/node_modules/@next/swc-linux-x64-musl/package.json'",
+    "time": "2025-12-18T18:20:44.349Z"
+  },
+  "@next/swc-darwin-x64": {
+    "error": "ENOENT: no such file or directory, open '/tmp/camelcost-84375-1766082053712/node_modules/@next/swc-darwin-x64/package.json'",
+    "time": "2025-12-18T18:20:53.868Z"
+  },
+  "@next/swc-linux-arm64-gnu": {
+    "error": "ENOENT: no such file or directory, open '/tmp/camelcost-84375-1766082053867/node_modules/@next/swc-linux-arm64-gnu/package.json'",
+    "time": "2025-12-18T18:20:54.168Z"
+  },
+  "@next/swc-win32-arm64-msvc": {
+    "error": "ENOENT: no such file or directory, open '/tmp/camelcost-84375-1766082083836/node_modules/@next/swc-win32-arm64-msvc/package.json'",
+    "time": "2025-12-18T18:21:33.013Z"
+  },
+  "@next/swc-darwin-arm64": {
+    "error": "../../../../../../private/tmp/camelcost-84375-1766082053274/node_modules/@next/swc-darwin-arm64/next-swc.darwin-arm64.node (1:0): Unexpected character '�' (Note that you need plugins to import files that are not JavaScript)",
+    "time": "2025-12-18T18:25:01.635Z"
+  },
+  "@next/swc-linux-arm64-musl": {
+    "error": "ENOENT: no such file or directory, open '/tmp/camelcost-84375-1766082302712/node_modules/@next/swc-linux-arm64-musl/package.json'",
+    "time": "2025-12-18T18:25:03.131Z"
+  },
+  "@next/swc-win32-x64-msvc": {
+    "error": "ENOENT: no such file or directory, open '/tmp/camelcost-84375-1766082303108/node_modules/@next/swc-win32-x64-msvc/package.json'",
+    "time": "2025-12-18T18:25:03.580Z"
+  },
+  "@next/swc-win32-ia32-msvc": {
+    "error": "ENOENT: no such file or directory, open '/tmp/camelcost-84375-1766082304735/node_modules/@next/swc-win32-ia32-msvc/package.json'",
+    "time": "2025-12-18T18:25:04.941Z"
+  },
+  "@next/swc-android-arm64": {
+    "error": "ENOENT: no such file or directory, open '/tmp/camelcost-84375-1766082304940/node_modules/@next/swc-android-arm64/package.json'",
+    "time": "2025-12-18T18:25:05.164Z"
+  },
+  "storybook-next-intl": {
+    "error": "Could not load /private/tmp/camelcost-84375-1766082305162/node_modules/storybook-next-intl/dist/index.js: ENOENT: no such file or directory, open '/private/tmp/camelcost-84375-1766082305162/node_modules/storybook-next-intl/dist/index.js'",
+    "time": "2025-12-18T18:25:13.727Z"
+  },
+  "@module-federation/nextjs-mf": {
+    "error": "[plugin json] ../../../../../../private/tmp/camelcost-84375-1766082317027/node_modules/webpack/schemas/WebpackOptions.json: Could not parse JSON file",
+    "time": "2025-12-18T18:26:00.059Z"
+  },
+  "@codecov/nextjs-webpack-plugin": {
+    "error": "spawnSync /bin/sh ETIMEDOUT",
+    "time": "2025-12-18T18:27:24.934Z"
+  },
+  "vite-plugin-storybook-nextjs": {
+    "error": "Unexpected token `production`. Expected identifier in /private/tmp/camelcost-84375-1766082705917/node_modules/vite/dist/node/chunks/config.js",
+    "time": "2025-12-18T18:31:48.789Z"
+  },
+  "@nuxt/devtools": {
+    "error": "Unexpected token `production`. Expected identifier in /private/tmp/camelcost-84375-1766082711053/node_modules/vite/dist/node/chunks/config.js",
+    "time": "2025-12-18T18:31:55.380Z"
+  },
+  "@pinia/nuxt": {
+    "error": "spawnSync /bin/sh ETIMEDOUT",
+    "time": "2025-12-18T18:33:06.731Z"
+  },
+  "@nuxt/vite-builder": {
+    "error": "../../../../../../private/tmp/camelcost-84375-1766082786726/node_modules/@nuxt/vite-builder/dist/index.mjs (1122:7): Unexpected token `production`. Expected identifier (Note that you need plugins to import files that are not JavaScript)",
+    "time": "2025-12-18T18:33:08.357Z"
+  },
+  "@vueuse/nuxt": {
+    "error": "spawnSync /bin/sh ETIMEDOUT",
+    "time": "2025-12-18T18:34:07.777Z"
+  },
+  "@nuxt/nitro-server": {
+    "error": "spawnSync /bin/sh ETIMEDOUT",
+    "time": "2025-12-18T18:35:25.877Z"
+  },
+  "nuxt-i18n-composable": {
+    "error": "../../../../../../private/tmp/camelcost-84375-1766082944898/node_modules/@nuxtjs/composition-api/dist/runtime/index.mjs (1:175): \"set\" is not exported by \"../../../../../../private/tmp/camelcost-84375-1766082944898/node_modules/vue/dist/vue.runtime.esm-bundler.js\", imported by \"../../../../../../private/tmp/camelcost-84375-1766082944898/node_modules/@nuxtjs/composition-api/dist/runtime/index.mjs\".",
+    "time": "2025-12-18T18:36:02.113Z"
+  },
+  "@angular-devkit/build-angular": {
+    "error": "[plugin json] ../../../../../../private/tmp/camelcost-84375-1766083004972/node_modules/webpack/schemas/WebpackOptions.json: Could not parse JSON file",
+    "time": "2025-12-18T18:37:02.483Z"
+  },
+  "@angular/build": {
+    "error": "Unexpected token `production`. Expected identifier in /private/tmp/camelcost-84375-1766083030490/node_modules/vite/dist/node/chunks/config.js",
+    "time": "2025-12-18T18:37:26.610Z"
+  },
+  "@sveltejs/vite-plugin-svelte": {
+    "error": "Unexpected token `production`. Expected identifier in /private/tmp/camelcost-84375-1766083084118/node_modules/vite/dist/node/chunks/config.js",
+    "time": "2025-12-18T18:38:05.619Z"
+  },
+  "svelte-sonner": {
+    "error": "../../../../../../private/tmp/camelcost-84375-1766083086546/node_modules/svelte-sonner/dist/Loader.svelte (1:0): Expression expected (Note that you need plugins to import files that are not JavaScript)",
+    "time": "2025-12-18T18:38:06.885Z"
+  },
+  "vite-plugin-solid": {
+    "error": "Unexpected token `production`. Expected identifier in /private/tmp/camelcost-84375-1766083088617/node_modules/vite/dist/node/chunks/config.js",
+    "time": "2025-12-18T18:38:10.147Z"
+  },
+  "@unocss/astro": {
+    "error": "Unexpected token `production`. Expected identifier in /private/tmp/camelcost-84375-1766083164924/node_modules/vite/dist/node/chunks/config.js",
+    "time": "2025-12-18T18:39:26.540Z"
+  },
+  "astro-auto-import": {
+    "error": "spawnSync /bin/sh ETIMEDOUT",
+    "time": "2025-12-18T18:40:49.522Z"
+  },
+  "@workflow/astro": {
+    "error": "../../../../../../private/tmp/camelcost-84375-1766083250029/node_modules/@swc/core-darwin-arm64/swc.darwin-arm64.node (1:0): Unexpected character '�' (Note that you need plugins to import files that are not JavaScript)",
+    "time": "2025-12-18T18:41:01.100Z"
+  },
+  "astro-embed": {
+    "error": "../../../../../../private/tmp/camelcost-84375-1766083261607/node_modules/@astro-community/astro-embed-bluesky/src/index.ts (2:7): Expected '{', got 'type' (Note that you need plugins to import files that are not JavaScript)",
+    "time": "2025-12-18T18:41:03.965Z"
+  },
+  "@remix-run/dev": {
+    "error": "spawnSync /bin/sh ETIMEDOUT",
+    "time": "2025-12-18T18:42:05.503Z"
+  },
+  "@remix-run/testing": {
+    "error": "spawnSync /bin/sh ETIMEDOUT",
+    "time": "2025-12-18T18:43:06.015Z"
+  },
+  "@shopify/shopify-app-remix": {
+    "error": "spawnSync /bin/sh ETIMEDOUT",
+    "time": "2025-12-18T18:44:08.476Z"
+  },
+  "nestjs-otel": {
+    "error": "spawnSync /bin/sh ETIMEDOUT",
+    "time": "2025-12-18T18:46:04.887Z"
+  },
+  "@willsoto/nestjs-prometheus": {
+    "error": "spawnSync /bin/sh ETIMEDOUT",
+    "time": "2025-12-18T18:47:05.222Z"
+  },
+  "@nestjs-modules/mailer": {
+    "error": "spawnSync /bin/sh ETIMEDOUT",
+    "time": "2025-12-18T18:48:28.886Z"
+  },
+  "@types/ramda": {
+    "error": "Could not load /private/tmp/camelcost-84375-1766083750137/node_modules/@types/ramda/es/index.js: ENOENT: no such file or directory, open '/private/tmp/camelcost-84375-1766083750137/node_modules/@types/ramda/es/index.js'",
+    "time": "2025-12-18T18:49:10.581Z"
+  },
+  "@no-day/fp-ts-graph": {
+    "error": "../../../../../../private/tmp/camelcost-84375-1766083797233/node_modules/@no-day/fp-ts-graph/src/index.ts (31:7): Expected '{', got 'interface' (Note that you need plugins to import files that are not JavaScript)",
+    "time": "2025-12-18T18:49:57.901Z"
+  },
+  "ky-chat": {
+    "error": "../../../../../../private/tmp/camelcost-84375-1766083856731/node_modules/ky-chat/packages/styles/index.scss (1:1): Expected ident (Note that you need plugins to import files that are not JavaScript)",
+    "time": "2025-12-18T18:51:06.115Z"
+  },
+  "@angular/material-date-fns-adapter": {
+    "error": "spawnSync /bin/sh ETIMEDOUT",
+    "time": "2025-12-18T18:52:56.814Z"
+  },
+  "ngx-date-fns": {
+    "error": "spawnSync /bin/sh ETIMEDOUT",
+    "time": "2025-12-18T18:54:18.801Z"
+  },
+  "@types/luxon": {
+    "error": "Could not resolve \"./index.js\" from \"../../../../../../private/tmp/camelcost-84375-1766084066700/node_modules/@types/luxon/index.d.mts\"",
+    "time": "2025-12-18T18:54:28.621Z"
+  },
+  "@angular/material-luxon-adapter": {
+    "error": "spawnSync /bin/sh ETIMEDOUT",
+    "time": "2025-12-18T18:55:32.325Z"
+  },
+  "@rschedule/luxon-date-adapter": {
+    "error": "../../../../../../private/tmp/camelcost-84375-1766084136504/node_modules/@rschedule/luxon-date-adapter/es2015/v1-main.js (2:9): \"LocalZone\" is not exported by \"../../../../../../private/tmp/camelcost-84375-1766084136504/node_modules/luxon/src/luxon.js\", imported by \"../../../../../../private/tmp/camelcost-84375-1766084136504/node_modules/@rschedule/luxon-date-adapter/es2015/v1-main.js\".",
+    "time": "2025-12-18T18:55:38.160Z"
+  },
+  "mobx-angular": {
+    "error": "spawnSync /bin/sh ETIMEDOUT",
+    "time": "2025-12-18T18:56:57.914Z"
+  },
+  "@swc-jotai/react-refresh": {
+    "error": "../../../../../../private/tmp/camelcost-84375-1766084229435/node_modules/@swc-jotai/react-refresh/swc_jotai_react_refresh.wasm (1:0): Unexpected character '\\0' (Note that you need plugins to import files that are not JavaScript)",
+    "time": "2025-12-18T18:57:10.671Z"
+  },
+  "@swc-jotai/debug-label": {
+    "error": "../../../../../../private/tmp/camelcost-84375-1766084236731/node_modules/@swc-jotai/debug-label/swc_jotai_debug_label.wasm (1:0): Unexpected character '\\0' (Note that you need plugins to import files that are not JavaScript)",
+    "time": "2025-12-18T18:57:17.165Z"
+  },
+  "recoil-sync": {
+    "error": "spawnSync /bin/sh ETIMEDOUT",
+    "time": "2025-12-18T18:58:21.118Z"
+  },
+  "recoil-persist": {
+    "error": "spawnSync /bin/sh ETIMEDOUT",
+    "time": "2025-12-18T18:59:21.124Z"
+  },
+  "recoil-mock": {
+    "error": "spawnSync /bin/sh ETIMEDOUT",
+    "time": "2025-12-18T19:00:23.349Z"
+  },
+  "react-native-recoil-persist": {
+    "error": "Expression expected in /private/tmp/camelcost-84375-1766084423348/node_modules/react-native-recoil-persist/build/PersistGate.js",
+    "time": "2025-12-18T19:00:24.707Z"
+  },
+  "mantine-form-valibot-resolver": {
+    "error": "spawnSync /bin/sh ETIMEDOUT",
+    "time": "2025-12-18T19:03:18.516Z"
+  },
+  "typeorm": {
+    "error": "Timeout",
+    "time": "2025-12-18T19:06:54.946Z"
+  },
+  "@adminjs/typeorm": {
+    "error": "../../../../../../private/tmp/camelcost-84375-1766084819199/node_modules/fsevents/fsevents.node (1:0): Unexpected character '�' (Note that you need plugins to import files that are not JavaScript)",
+    "time": "2025-12-18T19:07:17.169Z"
+  },
+  "@nestjs/mongoose": {
+    "error": "spawnSync /bin/sh ETIMEDOUT",
+    "time": "2025-12-18T19:08:58.609Z"
+  },
+  "sass-embedded-linux-x64": {
+    "error": "ENOENT: no such file or directory, open '/tmp/camelcost-84375-1766085007882/node_modules/sass-embedded-linux-x64/package.json'",
+    "time": "2025-12-18T19:10:07.939Z"
+  },
+  "sass-embedded-linux-musl-x64": {
+    "error": "ENOENT: no such file or directory, open '/tmp/camelcost-84375-1766085009351/node_modules/sass-embedded-linux-musl-x64/package.json'",
+    "time": "2025-12-18T19:10:09.458Z"
+  },
+  "next-with-less": {
+    "error": "spawnSync /bin/sh ETIMEDOUT",
+    "time": "2025-12-18T19:11:20.124Z"
+  },
+  "@mui/styled-engine-sc": {
+    "error": "spawnSync /bin/sh ETIMEDOUT",
+    "time": "2025-12-18T19:12:21.297Z"
+  },
+  "@swc/plugin-styled-components": {
+    "error": "../../../../../../private/tmp/camelcost-84375-1766085144125/node_modules/@swc/plugin-styled-components/swc_plugin_styled_components.wasm (1:0): Unexpected character '\\0' (Note that you need plugins to import files that are not JavaScript)",
+    "time": "2025-12-18T19:12:25.993Z"
+  },
+  "styled-normalize": {
+    "error": "spawnSync /bin/sh ETIMEDOUT",
+    "time": "2025-12-18T19:13:26.528Z"
+  },
+  "@emotion/native": {
+    "error": "Expected 'from', got 'typeOf' in /private/tmp/camelcost-84375-1766085223367/node_modules/react-native/index.js",
+    "time": "2025-12-18T19:13:45.286Z"
+  },
+  "@swc/plugin-emotion": {
+    "error": "../../../../../../private/tmp/camelcost-84375-1766085225304/node_modules/@swc/plugin-emotion/swc_plugin_emotion.wasm (1:0): Unexpected character '\\0' (Note that you need plugins to import files that are not JavaScript)",
+    "time": "2025-12-18T19:13:46.209Z"
+  },
+  "@chakra-ui/control-box": {
+    "error": "spawnSync /bin/sh ETIMEDOUT",
+    "time": "2025-12-18T19:15:14.817Z"
+  },
+  "@chakra-ui/progress": {
+    "error": "spawnSync /bin/sh ETIMEDOUT",
+    "time": "2025-12-18T19:16:18.151Z"
+  },
+  "@chakra-ui/icons": {
+    "error": "../../../../../../private/tmp/camelcost-84375-1766085378150/node_modules/@chakra-ui/icons/dist/esm/Spinner.mjs (2:9): \"forwardRef\" is not exported by \"../../../../../../private/tmp/camelcost-84375-1766085378150/node_modules/@chakra-ui/react/dist/esm/index.js\", imported by \"../../../../../../private/tmp/camelcost-84375-1766085378150/node_modules/@chakra-ui/icons/dist/esm/Spinner.mjs\".",
+    "time": "2025-12-18T19:16:21.646Z"
+  },
+  "@chakra-ui/textarea": {
+    "error": "spawnSync /bin/sh ETIMEDOUT",
+    "time": "2025-12-18T19:17:19.436Z"
+  },
+  "@chakra-ui/tabs": {
+    "error": "spawnSync /bin/sh ETIMEDOUT",
+    "time": "2025-12-18T19:18:19.444Z"
+  },
+  "@chakra-ui/layout": {
+    "error": "spawnSync /bin/sh ETIMEDOUT",
+    "time": "2025-12-18T19:19:19.451Z"
+  },
+  "@mantine/code-highlight": {
+    "error": "spawnSync /bin/sh ETIMEDOUT",
+    "time": "2025-12-18T19:20:30.319Z"
+  },
+  "@mantine/spotlight": {
+    "error": "spawnSync /bin/sh ETIMEDOUT",
+    "time": "2025-12-18T19:21:33.701Z"
+  },
+  "antd": {
+    "error": "Timeout",
+    "time": "2025-12-18T19:24:45.174Z"
+  },
+  "@ant-design/icons": {
+    "error": "Timeout",
+    "time": "2025-12-18T19:29:56.932Z"
+  },
+  "@ant-design/pro-provider": {
+    "error": "Timeout",
+    "time": "2025-12-18T19:33:06.476Z"
+  },
+  "@ant-design/pro-utils": {
+    "error": "Timeout",
+    "time": "2025-12-18T19:33:16.941Z"
+  },
+  "@ant-design/icons-vue": {
+    "error": "Timeout",
+    "time": "2025-12-18T19:33:16.941Z"
+  },
+  "@ant-design/pro-layout": {
+    "error": "Timeout",
+    "time": "2025-12-18T19:36:29.820Z"
+  },
+  "@ant-design/compatible": {
+    "error": "Timeout",
+    "time": "2025-12-18T19:38:48.088Z"
+  },
+  "react-bootstrap-icons": {
+    "error": "Timeout",
+    "time": "2025-12-18T19:44:15.727Z"
+  },
+  "radix-ui": {
+    "error": "Timeout",
+    "time": "2025-12-18T19:44:56.712Z"
+  },
+  "@radix-ui/themes": {
+    "error": "Timeout",
+    "time": "2025-12-18T19:45:16.582Z"
+  },
+  "@radix-ui/react-icons": {
+    "error": "Timeout",
+    "time": "2025-12-18T19:48:44.357Z"
+  },
+  "bits-ui": {
+    "error": "../../../../../../private/tmp/camelcost-84375-1766087377590/node_modules/bits-ui/dist/bits/utilities/portal/portal.svelte (1:0): Expression expected (Note that you need plugins to import files that are not JavaScript)",
+    "time": "2025-12-18T19:49:43.331Z"
+  },
+  "@headlessui/vue": {
+    "error": "Timeout",
+    "time": "2025-12-18T19:53:11.442Z"
+  },
+  "svelte-headlessui-combobox-temporary": {
+    "error": "../../../../../../private/tmp/camelcost-84375-1766087595063/node_modules/svelte-headlessui-combobox-temporary/components/label/Label.svelte (1:0): Expression expected (Note that you need plugins to import files that are not JavaScript)",
+    "time": "2025-12-18T19:53:18.346Z"
+  },
+  "@rgossiaux/svelte-headlessui": {
+    "error": "../../../../../../private/tmp/camelcost-84375-1766087596504/node_modules/@rgossiaux/svelte-headlessui/components/dialog/DialogTitle.svelte (1:0): Expression expected (Note that you need plugins to import files that are not JavaScript)",
+    "time": "2025-12-18T19:53:21.307Z"
+  },
+  "@nandorojo/heroicons": {
+    "error": "Expected 'from', got 'typeOf' in /private/tmp/camelcost-84375-1766087779799/node_modules/react-native/index.js",
+    "time": "2025-12-18T19:56:32.913Z"
+  },
+  "@styled-icons/heroicons-outline": {
+    "error": "Timeout",
+    "time": "2025-12-18T19:59:29.620Z"
+  },
+  "@styled-icons/heroicons-solid": {
+    "error": "spawnSync /bin/sh ETIMEDOUT",
+    "time": "2025-12-18T20:00:31.112Z"
+  },
+  "@steeze-ui/heroicons": {
+    "error": "Timeout",
+    "time": "2025-12-18T20:03:31.254Z"
+  },
+  "@fortawesome/angular-fontawesome": {
+    "error": "spawnSync /bin/sh ETIMEDOUT",
+    "time": "2025-12-18T20:04:34.842Z"
+  },
+  "@fortawesome/free-regular-svg-icons": {
+    "error": "Timeout",
+    "time": "2025-12-18T20:07:36.147Z"
+  },
+  "@fortawesome/free-brands-svg-icons": {
+    "error": "Timeout",
+    "time": "2025-12-18T20:07:39.651Z"
+  },
+  "@rinminase/ng-fortawesome": {
+    "error": "spawnSync /bin/sh ETIMEDOUT",
+    "time": "2025-12-18T20:08:42.698Z"
+  },
+  "@icon-park/react": {
+    "error": "Timeout",
+    "time": "2025-12-18T20:12:21.684Z"
+  },
+  "pcln-icons": {
+    "error": "Timeout",
+    "time": "2025-12-18T20:15:28.436Z"
+  },
+  "framer": {
+    "error": "Timeout",
+    "time": "2025-12-18T20:16:07.716Z"
+  },
+  "@nextui-org/framer-transitions": {
+    "error": "spawnSync /bin/sh ETIMEDOUT",
+    "time": "2025-12-18T20:17:30.593Z"
+  },
+  "svelte-motion": {
+    "error": "../../../../../../private/tmp/camelcost-84375-1766089106138/node_modules/svelte-motion/src/components/MotionDiv.svelte (1:0): Expression expected (Note that you need plugins to import files that are not JavaScript)",
+    "time": "2025-12-18T20:18:34.124Z"
+  },
+  "@legendapp/motion": {
+    "error": "Expected 'from', got 'typeOf' in /private/tmp/camelcost-84375-1766089176626/node_modules/react-native/index.js",
+    "time": "2025-12-18T20:19:46.915Z"
+  },
+  "@atlaskit/motion": {
+    "error": "../../../../../../private/tmp/camelcost-84375-1766089187664/node_modules/@atlaskit/motion/dist/esm/entering/keyframes-motion.compiled.css (1:0): Expression expected (Note that you need plugins to import files that are not JavaScript)",
+    "time": "2025-12-18T20:19:56.619Z"
+  },
+  "motion-v": {
+    "error": "Timeout",
+    "time": "2025-12-18T20:23:06.173Z"
+  },
+  "@types/three": {
+    "error": "Could not load /private/tmp/camelcost-84375-1766089527409/node_modules/@types/three/build/three.module.js: ENOENT: no such file or directory, open '/private/tmp/camelcost-84375-1766089527409/node_modules/@types/three/build/three.module.js'",
+    "time": "2025-12-18T20:25:37.726Z"
+  },
+  "@react-three/drei": {
+    "error": "spawnSync /bin/sh ETIMEDOUT",
+    "time": "2025-12-18T20:26:32.795Z"
+  },
+  "@react-three/rapier": {
+    "error": "spawnSync /bin/sh ETIMEDOUT",
+    "time": "2025-12-18T20:27:37.543Z"
+  },
+  "@react-three/cannon": {
+    "error": "spawnSync /bin/sh ETIMEDOUT",
+    "time": "2025-12-18T20:28:38.365Z"
+  },
+  "@react-three/xr": {
+    "error": "spawnSync /bin/sh ETIMEDOUT",
+    "time": "2025-12-18T20:29:39.652Z"
+  },
+  "three-stdlib": {
+    "error": "Timeout",
+    "time": "2025-12-18T20:33:23.754Z"
+  },
+  "@pmndrs/xr": {
+    "error": "Timeout",
+    "time": "2025-12-18T20:36:35.654Z"
+  },
+  "@react-three/uikit": {
+    "error": "spawnSync /bin/sh ETIMEDOUT",
+    "time": "2025-12-18T20:38:33.514Z"
+  },
+  "r3f-native-orbitcontrols": {
+    "error": "Expected 'from', got 'typeOf' in /private/tmp/camelcost-84375-1766090313512/node_modules/react-native/index.js",
+    "time": "2025-12-18T20:38:42.527Z"
+  },
+  "@react-three/uikit-default": {
+    "error": "spawnSync /bin/sh ETIMEDOUT",
+    "time": "2025-12-18T20:39:40.638Z"
+  },
+  "glodrei": {
+    "error": "spawnSync /bin/sh ETIMEDOUT",
+    "time": "2025-12-18T20:40:44.022Z"
+  },
+  "@react-three/handle": {
+    "error": "spawnSync /bin/sh ETIMEDOUT",
+    "time": "2025-12-18T20:41:45.894Z"
+  },
+  "@radixdlt/babylon-core-api-sdk": {
+    "error": "Timeout",
+    "time": "2025-12-18T20:45:41.778Z"
+  },
+  "@esbuild/linux-x64": {
+    "error": "ENOENT: no such file or directory, open '/tmp/camelcost-84375-1766090777406/node_modules/@esbuild/linux-x64/package.json'",
+    "time": "2025-12-18T20:46:21.169Z"
+  },
+  "@esbuild/android-arm": {
+    "error": "ENOENT: no such file or directory, open '/tmp/camelcost-84375-1766090781092/node_modules/@esbuild/android-arm/package.json'",
+    "time": "2025-12-18T20:46:34.413Z"
+  },
+  "@esbuild/android-x64": {
+    "error": "ENOENT: no such file or directory, open '/tmp/camelcost-84375-1766090865193/node_modules/@esbuild/android-x64/package.json'",
+    "time": "2025-12-18T20:47:46.305Z"
+  },
+  "@esbuild/netbsd-x64": {
+    "error": "ENOENT: no such file or directory, open '/tmp/camelcost-84375-1766090872165/node_modules/@esbuild/netbsd-x64/package.json'",
+    "time": "2025-12-18T20:47:53.325Z"
+  },
+  "@esbuild/linux-arm": {
+    "error": "ENOENT: no such file or directory, open '/tmp/camelcost-84375-1766090873251/node_modules/@esbuild/linux-arm/package.json'",
+    "time": "2025-12-18T20:47:53.328Z"
+  },
+  "@esbuild/win32-x64": {
+    "error": "ENOENT: no such file or directory, open '/tmp/camelcost-84375-1766090873328/node_modules/@esbuild/win32-x64/package.json'",
+    "time": "2025-12-18T20:47:54.657Z"
+  },
+  "@esbuild/openbsd-x64": {
+    "error": "ENOENT: no such file or directory, open '/tmp/camelcost-84375-1766090874619/node_modules/@esbuild/openbsd-x64/package.json'",
+    "time": "2025-12-18T20:47:59.707Z"
+  },
+  "@esbuild/darwin-x64": {
+    "error": "ENOENT: no such file or directory, open '/tmp/camelcost-84375-1766090882384/node_modules/@esbuild/darwin-x64/package.json'",
+    "time": "2025-12-18T20:48:05.035Z"
+  },
+  "@esbuild/win32-ia32": {
+    "error": "ENOENT: no such file or directory, open '/tmp/camelcost-84375-1766090884999/node_modules/@esbuild/win32-ia32/package.json'",
+    "time": "2025-12-18T20:48:05.140Z"
+  },
+  "@esbuild/linux-ia32": {
+    "error": "ENOENT: no such file or directory, open '/tmp/camelcost-84375-1766090885140/node_modules/@esbuild/linux-ia32/package.json'",
+    "time": "2025-12-18T20:48:07.321Z"
+  },
+  "@esbuild/linux-arm64": {
+    "error": "ENOENT: no such file or directory, open '/tmp/camelcost-84375-1766090887272/node_modules/@esbuild/linux-arm64/package.json'",
+    "time": "2025-12-18T20:48:07.647Z"
+  },
+  "@esbuild/freebsd-x64": {
+    "error": "ENOENT: no such file or directory, open '/tmp/camelcost-84375-1766090887646/node_modules/@esbuild/freebsd-x64/package.json'",
+    "time": "2025-12-18T20:48:08.249Z"
+  },
+  "@swc/jest": {
+    "error": "../../../../../../private/tmp/camelcost-84375-1766090908792/node_modules/@swc/core-darwin-arm64/swc.darwin-arm64.node (1:0): Unexpected character '�' (Note that you need plugins to import files that are not JavaScript)",
+    "time": "2025-12-18T20:48:48.851Z"
+  },
+  "@vitejs/plugin-react-swc": {
+    "error": "Unexpected token `production`. Expected identifier in /private/tmp/camelcost-84375-1766090923650/node_modules/vite/dist/node/chunks/config.js",
+    "time": "2025-12-18T20:48:58.100Z"
+  },
+  "@swc/cli": {
+    "error": "../../../../../../private/tmp/camelcost-84375-1766090914231/node_modules/@swc/core-darwin-arm64/swc.darwin-arm64.node (1:0): Unexpected character '�' (Note that you need plugins to import files that are not JavaScript)",
+    "time": "2025-12-18T20:49:05.161Z"
+  },
+  "@swc-node/core": {
+    "error": "../../../../../../private/tmp/camelcost-84375-1766090916408/node_modules/@swc/core-darwin-arm64/swc.darwin-arm64.node (1:0): Unexpected character '�' (Note that you need plugins to import files that are not JavaScript)",
+    "time": "2025-12-18T20:49:06.537Z"
+  },
+  "unplugin-swc": {
+    "error": "../../../../../../private/tmp/camelcost-84375-1766090950024/node_modules/@swc/core-darwin-arm64/swc.darwin-arm64.node (1:0): Unexpected character '�' (Note that you need plugins to import files that are not JavaScript)",
+    "time": "2025-12-18T20:49:24.824Z"
+  },
+  "@sentry/webpack-plugin": {
+    "error": "[plugin json] ../../../../../../private/tmp/camelcost-84375-1766090986150/node_modules/webpack/schemas/WebpackOptions.json: Could not parse JSON file",
+    "time": "2025-12-18T20:49:57.840Z"
+  },
+  "@rollup/rollup-linux-x64-musl": {
+    "error": "ENOENT: no such file or directory, open '/tmp/camelcost-84375-1766090987753/node_modules/@rollup/rollup-linux-x64-musl/package.json'",
+    "time": "2025-12-18T20:49:59.253Z"
+  },
+  "@rollup/rollup-linux-x64-gnu": {
+    "error": "ENOENT: no such file or directory, open '/tmp/camelcost-84375-1766091018460/node_modules/@rollup/rollup-linux-x64-gnu/package.json'",
+    "time": "2025-12-18T20:50:21.071Z"
+  },
+  "@rollup/rollup-darwin-arm64": {
+    "error": "../../../../../../private/tmp/camelcost-84375-1766091021008/node_modules/@rollup/rollup-darwin-arm64/rollup.darwin-arm64.node (1:0): Unexpected character '�' (Note that you need plugins to import files that are not JavaScript)",
+    "time": "2025-12-18T20:50:28.063Z"
+  },
+  "@rollup/rollup-win32-x64-msvc": {
+    "error": "ENOENT: no such file or directory, open '/tmp/camelcost-84375-1766091022421/node_modules/@rollup/rollup-win32-x64-msvc/package.json'",
+    "time": "2025-12-18T20:50:28.799Z"
+  },
+  "@rollup/rollup-linux-arm64-gnu": {
+    "error": "ENOENT: no such file or directory, open '/tmp/camelcost-84375-1766091028701/node_modules/@rollup/rollup-linux-arm64-gnu/package.json'",
+    "time": "2025-12-18T20:50:31.068Z"
+  },
+  "@rollup/rollup-darwin-x64": {
+    "error": "ENOENT: no such file or directory, open '/tmp/camelcost-84375-1766091031012/node_modules/@rollup/rollup-darwin-x64/package.json'",
+    "time": "2025-12-18T20:50:32.302Z"
+  },
+  "@rollup/rollup-freebsd-arm64": {
+    "error": "ENOENT: no such file or directory, open '/tmp/camelcost-84375-1766091032278/node_modules/@rollup/rollup-freebsd-arm64/package.json'",
+    "time": "2025-12-18T20:50:32.786Z"
+  },
+  "@rollup/rollup-android-arm64": {
+    "error": "ENOENT: no such file or directory, open '/tmp/camelcost-84375-1766091036596/node_modules/@rollup/rollup-android-arm64/package.json'",
+    "time": "2025-12-18T20:50:39.079Z"
+  },
+  "@rollup/rollup-linux-arm64-musl": {
+    "error": "ENOENT: no such file or directory, open '/tmp/camelcost-84375-1766091038998/node_modules/@rollup/rollup-linux-arm64-musl/package.json'",
+    "time": "2025-12-18T20:50:40.114Z"
+  },
+  "@rollup/rollup-linux-arm-musleabihf": {
+    "error": "ENOENT: no such file or directory, open '/tmp/camelcost-84375-1766091040098/node_modules/@rollup/rollup-linux-arm-musleabihf/package.json'",
+    "time": "2025-12-18T20:50:40.659Z"
+  },
+  "@rollup/rollup-freebsd-x64": {
+    "error": "ENOENT: no such file or directory, open '/tmp/camelcost-84375-1766091040651/node_modules/@rollup/rollup-freebsd-x64/package.json'",
+    "time": "2025-12-18T20:50:40.953Z"
+  },
+  "@rollup/rollup-win32-ia32-msvc": {
+    "error": "ENOENT: no such file or directory, open '/tmp/camelcost-84375-1766091040766/node_modules/@rollup/rollup-win32-ia32-msvc/package.json'",
+    "time": "2025-12-18T20:50:41.011Z"
+  },
+  "@rollup/rollup-android-arm-eabi": {
+    "error": "ENOENT: no such file or directory, open '/tmp/camelcost-84375-1766091041009/node_modules/@rollup/rollup-android-arm-eabi/package.json'",
+    "time": "2025-12-18T20:50:42.270Z"
+  },
+  "@rollup/rollup-linux-s390x-gnu": {
+    "error": "ENOENT: no such file or directory, open '/tmp/camelcost-84375-1766091043439/node_modules/@rollup/rollup-linux-s390x-gnu/package.json'",
+    "time": "2025-12-18T20:50:43.883Z"
+  },
+  "@parcel/watcher-linux-x64-musl": {
+    "error": "ENOENT: no such file or directory, open '/tmp/camelcost-84375-1766091044802/node_modules/@parcel/watcher-linux-x64-musl/package.json'",
+    "time": "2025-12-18T20:50:46.440Z"
+  },
+  "@parcel/watcher-linux-x64-glibc": {
+    "error": "ENOENT: no such file or directory, open '/tmp/camelcost-84375-1766091046367/node_modules/@parcel/watcher-linux-x64-glibc/package.json'",
+    "time": "2025-12-18T20:50:47.001Z"
+  },
+  "@parcel/watcher-android-arm64": {
+    "error": "ENOENT: no such file or directory, open '/tmp/camelcost-84375-1766091048404/node_modules/@parcel/watcher-android-arm64/package.json'",
+    "time": "2025-12-18T20:50:49.962Z"
+  },
+  "@parcel/watcher-darwin-arm64": {
+    "error": "../../../../../../private/tmp/camelcost-84375-1766091086393/node_modules/@parcel/watcher-darwin-arm64/watcher.node (1:0): Unexpected character '�' (Note that you need plugins to import files that are not JavaScript)",
+    "time": "2025-12-18T20:51:32.632Z"
+  },
+  "@plasmohq/parcel-runtime": {
+    "error": "spawnSync /bin/sh ETIMEDOUT",
+    "time": "2025-12-18T20:52:27.866Z"
+  },
+  "@parcel/watcher-win32-x64": {
+    "error": "ENOENT: no such file or directory, open '/tmp/camelcost-84375-1766091147864/node_modules/@parcel/watcher-win32-x64/package.json'",
+    "time": "2025-12-18T20:52:29.012Z"
+  },
+  "@parcel/watcher-freebsd-x64": {
+    "error": "ENOENT: no such file or directory, open '/tmp/camelcost-84375-1766091152963/node_modules/@parcel/watcher-freebsd-x64/package.json'",
+    "time": "2025-12-18T20:52:35.687Z"
+  },
+  "@parcel/watcher-win32-ia32": {
+    "error": "ENOENT: no such file or directory, open '/tmp/camelcost-84375-1766091155561/node_modules/@parcel/watcher-win32-ia32/package.json'",
+    "time": "2025-12-18T20:52:35.762Z"
+  },
+  "@parcel/watcher-darwin-x64": {
+    "error": "ENOENT: no such file or directory, open '/tmp/camelcost-84375-1766091188958/node_modules/@parcel/watcher-darwin-x64/package.json'",
+    "time": "2025-12-18T20:53:09.921Z"
+  },
+  "@parcel/watcher-win32-arm64": {
+    "error": "ENOENT: no such file or directory, open '/tmp/camelcost-84375-1766091189887/node_modules/@parcel/watcher-win32-arm64/package.json'",
+    "time": "2025-12-18T20:53:10.503Z"
+  },
+  "@parcel/watcher-linux-arm64-musl": {
+    "error": "ENOENT: no such file or directory, open '/tmp/camelcost-84375-1766091190502/node_modules/@parcel/watcher-linux-arm64-musl/package.json'",
+    "time": "2025-12-18T20:53:15.866Z"
+  },
+  "jest-circus": {
+    "error": "../../../../../../private/tmp/camelcost-84375-1766091231563/node_modules/fsevents/fsevents.node (1:0): Unexpected character '�' (Note that you need plugins to import files that are not JavaScript)",
+    "time": "2025-12-18T20:54:05.759Z"
+  },
+  "@wdio/mocha-framework": {
+    "error": "../../../../../../private/tmp/camelcost-84375-1766091368833/node_modules/fsevents/fsevents.node (1:0): Unexpected character '�' (Note that you need plugins to import files that are not JavaScript)",
+    "time": "2025-12-18T20:56:17.823Z"
+  },
+  "@cypress/webpack-preprocessor": {
+    "error": "[plugin json] ../../../../../../private/tmp/camelcost-84375-1766091582960/node_modules/webpack/schemas/WebpackOptions.json: Could not parse JSON file",
+    "time": "2025-12-18T20:59:52.477Z"
+  },
+  "@nrwl/cypress": {
+    "error": "../../../../../../private/tmp/camelcost-84375-1766091597279/node_modules/@nx/nx-darwin-arm64/nx.darwin-arm64.node (1:0): Unexpected character '�' (Note that you need plugins to import files that are not JavaScript)",
+    "time": "2025-12-18T21:00:21.457Z"
+  },
+  "cypress-vite": {
+    "error": "../../../../../../private/tmp/camelcost-84375-1766091611424/node_modules/cypress-vite/dist/index.mjs (43:9): Unexpected token `production`. Expected identifier (Note that you need plugins to import files that are not JavaScript)",
+    "time": "2025-12-18T21:00:22.495Z"
+  },
+  "allure-playwright": {
+    "error": "../../../../../../private/tmp/camelcost-84375-1766091629012/node_modules/fsevents/fsevents.node (1:0): Unexpected character '�' (Note that you need plugins to import files that are not JavaScript)",
+    "time": "2025-12-18T21:00:41.593Z"
+  },
+  "@playwright/mcp": {
+    "error": "../../../../../../private/tmp/camelcost-84375-1766091630981/node_modules/fsevents/fsevents.node (1:0): Unexpected character '�' (Note that you need plugins to import files that are not JavaScript)",
+    "time": "2025-12-18T21:00:47.085Z"
+  },
+  "playwright-bdd": {
+    "error": "../../../../../../private/tmp/camelcost-84375-1766091641832/node_modules/fsevents/fsevents.node (1:0): Unexpected character '�' (Note that you need plugins to import files that are not JavaScript)",
+    "time": "2025-12-18T21:01:10.201Z"
+  },
+  "playwright-qase-reporter": {
+    "error": "../../../../../../private/tmp/camelcost-84375-1766091738710/node_modules/fsevents/fsevents.node (1:0): Unexpected character '�' (Note that you need plugins to import files that are not JavaScript)",
+    "time": "2025-12-18T21:02:35.641Z"
+  },
+  "tslint-plugin-prettier": {
+    "error": "spawnSync /bin/sh ETIMEDOUT",
+    "time": "2025-12-18T21:10:34.824Z"
+  },
+  "react-native-tcp-socket": {
+    "error": "Expected 'from', got 'typeOf' in /private/tmp/camelcost-84375-1766092418936/node_modules/react-native/index.js",
+    "time": "2025-12-18T21:13:45.776Z"
+  },
+  "node-unix-socket": {
+    "error": "../../../../../../private/tmp/camelcost-84375-1766092426170/node_modules/node-unix-socket-darwin-arm64/node-unix-socket.darwin-arm64.node (1:0): Unexpected character '�' (Note that you need plugins to import files that are not JavaScript)",
+    "time": "2025-12-18T21:13:52.838Z"
+  },
+  "@kronos-integration/service-mqtt": {
+    "error": "../../../../../../private/tmp/camelcost-84375-1766092586413/node_modules/@kronos-integration/service-mqtt/src/service-mqtt.mjs (13:9): \"connect\" is not exported by \"../../../../../../private/tmp/camelcost-84375-1766092586413/node_modules/mqtt/dist/mqtt.esm.js\", imported by \"../../../../../../private/tmp/camelcost-84375-1766092586413/node_modules/@kronos-integration/service-mqtt/src/service-mqtt.mjs\".",
+    "time": "2025-12-18T21:16:35.967Z"
+  },
+  "trpc-to-openapi": {
+    "error": "spawnSync /bin/sh ETIMEDOUT",
+    "time": "2025-12-18T21:22:02.542Z"
+  },
+  "@aws-sdk/credential-provider-process": {
+    "error": "../../../../../../private/tmp/camelcost-84375-1766093160472/node_modules/@smithy/shared-ini-file-loader/dist-es/loadSharedConfigFiles.js (7:9): \"readFile\" is not exported by \"\u0000node-resolve:empty.js\", imported by \"../../../../../../private/tmp/camelcost-84375-1766093160472/node_modules/@smithy/shared-ini-file-loader/dist-es/loadSharedConfigFiles.js\".",
+    "time": "2025-12-18T21:26:06.126Z"
+  },
+  "@aws-sdk/credential-provider-ini": {
+    "error": "../../../../../../private/tmp/camelcost-84375-1766093158800/node_modules/@smithy/shared-ini-file-loader/dist-es/loadSharedConfigFiles.js (7:9): \"readFile\" is not exported by \"\u0000node-resolve:empty.js\", imported by \"../../../../../../private/tmp/camelcost-84375-1766093158800/node_modules/@smithy/shared-ini-file-loader/dist-es/loadSharedConfigFiles.js\".",
+    "time": "2025-12-18T21:26:11.166Z"
+  },
+  "@aws-sdk/credential-provider-sso": {
+    "error": "../../../../../../private/tmp/camelcost-84375-1766093161865/node_modules/@smithy/shared-ini-file-loader/dist-es/loadSharedConfigFiles.js (7:9): \"readFile\" is not exported by \"\u0000node-resolve:empty.js\", imported by \"../../../../../../private/tmp/camelcost-84375-1766093161865/node_modules/@smithy/shared-ini-file-loader/dist-es/loadSharedConfigFiles.js\".",
+    "time": "2025-12-18T21:26:13.896Z"
+  },
+  "@aws-sdk/credential-provider-login": {
+    "error": "../../../../../../private/tmp/camelcost-84375-1766093182126/node_modules/@smithy/shared-ini-file-loader/dist-es/loadSharedConfigFiles.js (7:9): \"readFile\" is not exported by \"\u0000node-resolve:empty.js\", imported by \"../../../../../../private/tmp/camelcost-84375-1766093182126/node_modules/@smithy/shared-ini-file-loader/dist-es/loadSharedConfigFiles.js\".",
+    "time": "2025-12-18T21:26:38.751Z"
+  },
+  "@aws-sdk/core": {
+    "error": "Timeout",
+    "time": "2025-12-18T21:29:24.994Z"
+  },
+  "@stripe/stripe-react-native": {
+    "error": "Expected 'from', got 'typeOf' in /private/tmp/camelcost-84375-1766093368594/node_modules/react-native/index.js",
+    "time": "2025-12-18T21:29:34.456Z"
+  },
+  "@stripe/stripe-terminal-react-native": {
+    "error": "Expected 'from', got 'typeOf' in /private/tmp/camelcost-84375-1766093384054/node_modules/react-native/index.js",
+    "time": "2025-12-18T21:29:50.952Z"
+  },
+  "@payloadcms/plugin-stripe": {
+    "error": "../../../../../../private/tmp/camelcost-84375-1766093397005/node_modules/payload/dist/uploads/getFileByPath.js (1:9): \"fileTypeFromFile\" is not exported by \"../../../../../../private/tmp/camelcost-84375-1766093397005/node_modules/file-type/core.js\", imported by \"../../../../../../private/tmp/camelcost-84375-1766093397005/node_modules/payload/dist/uploads/getFileByPath.js\".",
+    "time": "2025-12-18T21:30:19.112Z"
+  },
+  "ngx-paypal": {
+    "error": "spawnSync /bin/sh ETIMEDOUT",
+    "time": "2025-12-18T21:32:13.182Z"
+  },
+  "nest-winston": {
+    "error": "spawnSync /bin/sh ETIMEDOUT",
+    "time": "2025-12-18T21:37:36.145Z"
+  },
+  "winston-loki": {
+    "error": "../../../../../../private/tmp/camelcost-84375-1766093860018/node_modules/@napi-rs/snappy-darwin-arm64/snappy.darwin-arm64.node (1:0): Unexpected character '�' (Note that you need plugins to import files that are not JavaScript)",
+    "time": "2025-12-18T21:37:43.487Z"
+  },
+  "vue-argon-theme": {
+    "error": "../../../../../../private/tmp/camelcost-84375-1766094187578/node_modules/vue-argon-theme/lib/assets/scss/argon.scss (21:1): Expected ident (Note that you need plugins to import files that are not JavaScript)",
+    "time": "2025-12-18T21:43:11.343Z"
+  },
+  "@fontsource/monaspace-argon": {
+    "error": "../../../../../../private/tmp/camelcost-84375-1766094188906/node_modules/@fontsource/monaspace-argon/index.css (2:11): Expected ';', '}' or <eof> (Note that you need plugins to import files that are not JavaScript)",
+    "time": "2025-12-18T21:43:11.620Z"
+  },
+  "@argonprotocol/localchain": {
+    "error": "../../../../../../private/tmp/camelcost-84375-1766094190164/node_modules/@argonprotocol/localchain-darwin-arm64/localchain.darwin-arm64.node (1:0): Unexpected character '�' (Note that you need plugins to import files that are not JavaScript)",
+    "time": "2025-12-18T21:43:20.931Z"
+  },
+  "@node-rs/jsonwebtoken-linux-x64-gnu": {
+    "error": "ENOENT: no such file or directory, open '/tmp/camelcost-84375-1766094360858/node_modules/@node-rs/jsonwebtoken-linux-x64-gnu/package.json'",
+    "time": "2025-12-18T21:46:01.692Z"
+  },
+  "@node-rs/jsonwebtoken-linux-x64-musl": {
+    "error": "ENOENT: no such file or directory, open '/tmp/camelcost-84375-1766094363725/node_modules/@node-rs/jsonwebtoken-linux-x64-musl/package.json'",
+    "time": "2025-12-18T21:46:03.817Z"
+  },
+  "@node-rs/jsonwebtoken-linux-arm64-musl": {
+    "error": "ENOENT: no such file or directory, open '/tmp/camelcost-84375-1766094363817/node_modules/@node-rs/jsonwebtoken-linux-arm64-musl/package.json'",
+    "time": "2025-12-18T21:46:04.092Z"
+  },
+  "@node-rs/jsonwebtoken-linux-arm64-gnu": {
+    "error": "ENOENT: no such file or directory, open '/tmp/camelcost-84375-1766094389016/node_modules/@node-rs/jsonwebtoken-linux-arm64-gnu/package.json'",
+    "time": "2025-12-18T21:46:29.047Z"
+  },
+  "@node-rs/jsonwebtoken-darwin-x64": {
+    "error": "ENOENT: no such file or directory, open '/tmp/camelcost-84375-1766094389203/node_modules/@node-rs/jsonwebtoken-darwin-x64/package.json'",
+    "time": "2025-12-18T21:46:29.289Z"
+  },
+  "@node-rs/jsonwebtoken-darwin-arm64": {
+    "error": "../../../../../../private/tmp/camelcost-84375-1766094389046/node_modules/@node-rs/jsonwebtoken-darwin-arm64/jsonwebtoken.darwin-arm64.node (1:0): Unexpected character '�' (Note that you need plugins to import files that are not JavaScript)",
+    "time": "2025-12-18T21:46:31.634Z"
+  },
+  "@node-rs/jsonwebtoken-linux-arm-gnueabihf": {
+    "error": "ENOENT: no such file or directory, open '/tmp/camelcost-84375-1766094391677/node_modules/@node-rs/jsonwebtoken-linux-arm-gnueabihf/package.json'",
+    "time": "2025-12-18T21:46:31.799Z"
+  },
+  "@node-rs/jsonwebtoken-win32-x64-msvc": {
+    "error": "ENOENT: no such file or directory, open '/tmp/camelcost-84375-1766094391798/node_modules/@node-rs/jsonwebtoken-win32-x64-msvc/package.json'",
+    "time": "2025-12-18T21:46:31.997Z"
+  },
+  "@nestjs/passport": {
+    "error": "spawnSync /bin/sh ETIMEDOUT",
+    "time": "2025-12-18T21:48:54.371Z"
+  },
+  "@img/sharp-linuxmusl-x64": {
+    "error": "ENOENT: no such file or directory, open '/tmp/camelcost-84375-1766094537319/node_modules/@img/sharp-linuxmusl-x64/package.json'",
+    "time": "2025-12-18T21:48:57.588Z"
+  },
+  "@img/sharp-linux-x64": {
+    "error": "ENOENT: no such file or directory, open '/tmp/camelcost-84375-1766094537579/node_modules/@img/sharp-linux-x64/package.json'",
+    "time": "2025-12-18T21:48:59.588Z"
+  },
+  "@img/sharp-libvips-linuxmusl-x64": {
+    "error": "ENOENT: no such file or directory, open '/tmp/camelcost-84375-1766094539577/node_modules/@img/sharp-libvips-linuxmusl-x64/package.json'",
+    "time": "2025-12-18T21:48:59.885Z"
+  },
+  "@img/sharp-wasm32": {
+    "error": "ENOENT: no such file or directory, open '/tmp/camelcost-84375-1766094539877/node_modules/@img/sharp-wasm32/package.json'",
+    "time": "2025-12-18T21:49:00.090Z"
+  },
+  "@img/sharp-win32-x64": {
+    "error": "ENOENT: no such file or directory, open '/tmp/camelcost-84375-1766094553963/node_modules/@img/sharp-win32-x64/package.json'",
+    "time": "2025-12-18T21:49:14.278Z"
+  },
+  "@img/sharp-libvips-linux-x64": {
+    "error": "ENOENT: no such file or directory, open '/tmp/camelcost-84375-1766094554277/node_modules/@img/sharp-libvips-linux-x64/package.json'",
+    "time": "2025-12-18T21:49:14.518Z"
+  },
+  "@img/sharp-darwin-x64": {
+    "error": "ENOENT: no such file or directory, open '/tmp/camelcost-84375-1766094554509/node_modules/@img/sharp-darwin-x64/package.json'",
+    "time": "2025-12-18T21:49:14.646Z"
+  },
+  "@img/sharp-linux-s390x": {
+    "error": "ENOENT: no such file or directory, open '/tmp/camelcost-84375-1766094554638/node_modules/@img/sharp-linux-s390x/package.json'",
+    "time": "2025-12-18T21:49:14.869Z"
+  },
+  "@img/sharp-linux-arm64": {
+    "error": "ENOENT: no such file or directory, open '/tmp/camelcost-84375-1766094555048/node_modules/@img/sharp-linux-arm64/package.json'",
+    "time": "2025-12-18T21:49:16.530Z"
+  },
+  "@img/sharp-linux-arm": {
+    "error": "ENOENT: no such file or directory, open '/tmp/camelcost-84375-1766094559529/node_modules/@img/sharp-linux-arm/package.json'",
+    "time": "2025-12-18T21:49:19.831Z"
+  },
+  "@img/sharp-linuxmusl-arm64": {
+    "error": "ENOENT: no such file or directory, open '/tmp/camelcost-84375-1766094559818/node_modules/@img/sharp-linuxmusl-arm64/package.json'",
+    "time": "2025-12-18T21:49:19.996Z"
+  },
+  "jest-puppeteer": {
+    "error": "spawnSync /bin/sh ETIMEDOUT",
+    "time": "2025-12-18T21:51:43.552Z"
+  },
+  "snapdragon-cheerio": {
+    "error": "../../../../../../private/tmp/camelcost-84375-1766094762226/node_modules/snapdragon-node/utils.js (5:0): Illegal reassignment of import \"commonjsRequire\" in \"../../../../../../private/tmp/camelcost-84375-1766094762226/node_modules/snapdragon-node/utils.js\".",
+    "time": "2025-12-18T21:53:00.272Z"
+  },
+  "@hint/connector-jsdom": {
+    "error": "Could not resolve \"../../../../hint/package.json\" from \"\u0000../../../../hint/package.json?commonjs-external\"",
+    "time": "2025-12-18T21:55:00.178Z"
+  },
+  "karma-jsdom-launcher": {
+    "error": "../../../../../../private/tmp/camelcost-84375-1766094922992/node_modules/cssstyle/lib/generated/properties.js (4759:0): Unexpected token `.`. Expected ... , *,  (, [, :, , ?, = or an identifier",
+    "time": "2025-12-18T21:55:43.238Z"
+  },
+  "marked-man": {
+    "error": "../../../../../../private/tmp/camelcost-84375-1766094976274/node_modules/read-pkg/index.js (6:8): \"toPath\" is not exported by \"../../../../../../private/tmp/camelcost-84375-1766094976274/node_modules/unicorn-magic/default.js\", imported by \"../../../../../../private/tmp/camelcost-84375-1766094976274/node_modules/read-pkg/index.js\".",
+    "time": "2025-12-18T21:56:39.895Z"
+  },
+  "@react-pdf/types": {
+    "error": "Could not resolve \"./node\" from \"../../../../../../private/tmp/camelcost-84375-1766095039212/node_modules/@react-pdf/types/index.d.ts\"",
+    "time": "2025-12-18T21:57:24.457Z"
+  },
+  "react-fast-pdf": {
+    "error": "../../../../../../private/tmp/camelcost-84375-1766095066287/node_modules/react-pdf/dist/cjs/Page/TextLayer.css (16:0): Expression expected (Note that you need plugins to import files that are not JavaScript)",
+    "time": "2025-12-18T21:57:54.673Z"
+  },
+  "napi-nanoid": {
+    "error": "../../../../../../private/tmp/camelcost-84375-1766095432317/node_modules/napi-nanoid-darwin-arm64/napi-nanoid.darwin-arm64.node (1:0): Unexpected character '�' (Note that you need plugins to import files that are not JavaScript)",
+    "time": "2025-12-18T22:03:58.402Z"
+  },
+  "@micromint1npm/dolorem-repudiandae-accusamus": {
+    "error": "Command failed: bun add @micromint1npm/dolorem-repudiandae-accusamus --ignore-scripts 2>/dev/null",
+    "time": "2025-12-18T22:06:35.629Z"
+  },
+  "clsx-hooks": {
+    "error": "The left-hand side of an assignment expression must be a variable or a property access. in /private/tmp/camelcost-84375-1766095656448/node_modules/clsx-hooks/index.js",
+    "time": "2025-12-18T22:07:40.220Z"
+  },
+  "@rematch/immer": {
+    "error": "../../../../../../private/tmp/camelcost-84375-1766095703640/node_modules/@rematch/immer/dist/immer.esm.js (1:7): \"default\" is not exported by \"../../../../../../private/tmp/camelcost-84375-1766095703640/node_modules/immer/dist/immer.mjs\", imported by \"../../../../../../private/tmp/camelcost-84375-1766095703640/node_modules/@rematch/immer/dist/immer.esm.js\".",
+    "time": "2025-12-18T22:08:27.684Z"
+  },
+  "prompt-base": {
+    "error": "../../../../../../private/tmp/camelcost-84375-1766096146418/node_modules/log-utils/index.js (13:0): Illegal reassignment of import \"commonjsRequire\" in \"../../../../../../private/tmp/camelcost-84375-1766096146418/node_modules/log-utils/index.js\".",
+    "time": "2025-12-18T22:15:55.178Z"
+  },
+  "@sava-info-systems/api-maker-with-extensions": {
+    "error": "spawnSync /bin/sh ETIMEDOUT",
+    "time": "2025-12-18T22:18:30.343Z"
+  },
+  "webpack-progress-ora-plugin": {
+    "error": "[plugin json] ../../../../../../private/tmp/camelcost-84375-1766096310343/node_modules/webpack/schemas/WebpackOptions.json: Could not parse JSON file",
+    "time": "2025-12-18T22:18:33.464Z"
+  },
+  "@ora-io/cle-lib": {
+    "error": "Could not resolve \"./common/jubjub\" from \"../../../../../../private/tmp/camelcost-84375-1766096321360/node_modules/@ora-io/cle-lib/index.ts\"",
+    "time": "2025-12-18T22:18:48.430Z"
+  },
+  "element-theme-chalk": {
+    "error": "../../../../../../private/tmp/camelcost-84375-1766096373926/node_modules/element-theme-chalk/lib/index.css (1:27): Expected ';', '}' or <eof> (Note that you need plugins to import files that are not JavaScript)",
+    "time": "2025-12-18T22:19:35.158Z"
+  },
+  "@element-plus/theme-chalk": {
+    "error": "../../../../../../private/tmp/camelcost-84375-1766096384074/node_modules/@element-plus/theme-chalk/dist/index.css (1:17): Expression expected (Note that you need plugins to import files that are not JavaScript)",
+    "time": "2025-12-18T22:19:46.646Z"
+  },
+  "fs.extra": {
+    "error": "../../../../../../private/tmp/camelcost-84375-1766096671234/node_modules/mkdirp/index.js (9:15): Legacy octal escape is not permitted in strict mode",
+    "time": "2025-12-18T22:24:33.610Z"
+  },
+  "node-fs-extra": {
+    "error": "../../../../../../private/tmp/camelcost-84375-1766096685078/node_modules/mkdirp/index.js (9:15): Legacy octal escape is not permitted in strict mode",
+    "time": "2025-12-18T22:24:48.453Z"
+  },
+  "nodejs-fs-utils": {
+    "error": "../../../../../../private/tmp/camelcost-84375-1766096696897/node_modules/nodejs-fs-utils/fs/mkdirs/index.js (42:9): Legacy octal escape is not permitted in strict mode",
+    "time": "2025-12-18T22:25:00.354Z"
+  },
+  "@intlayer/chokidar": {
+    "error": "../../../../../../private/tmp/camelcost-84375-1766096700590/node_modules/fsevents/fsevents.node (1:0): Unexpected character '�' (Note that you need plugins to import files that are not JavaScript)",
+    "time": "2025-12-18T22:25:10.513Z"
+  },
+  "chokidar-debounced": {
+    "error": "../../../../../../private/tmp/camelcost-84375-1766096714050/node_modules/fsevents/fsevents.node (1:0): Unexpected character '�' (Note that you need plugins to import files that are not JavaScript)",
+    "time": "2025-12-18T22:25:19.884Z"
+  },
+  "dotenv-webpack": {
+    "error": "[plugin json] ../../../../../../private/tmp/camelcost-84375-1766096759589/node_modules/webpack/schemas/WebpackOptions.json: Could not parse JSON file",
+    "time": "2025-12-18T22:26:03.110Z"
+  },
+  "@dotenv-run/webpack": {
+    "error": "[plugin json] ../../../../../../private/tmp/camelcost-84375-1766096781003/node_modules/webpack/schemas/WebpackOptions.json: Could not parse JSON file",
+    "time": "2025-12-18T22:26:24.600Z"
+  },
+  "@smithy/node-config-provider": {
+    "error": "../../../../../../private/tmp/camelcost-84375-1766096782087/node_modules/@smithy/shared-ini-file-loader/dist-es/loadSharedConfigFiles.js (7:9): \"readFile\" is not exported by \"\u0000node-resolve:empty.js\", imported by \"../../../../../../private/tmp/camelcost-84375-1766096782087/node_modules/@smithy/shared-ini-file-loader/dist-es/loadSharedConfigFiles.js\".",
+    "time": "2025-12-18T22:26:26.822Z"
+  },
+  "gatsby-plugin-react-helmet-async": {
+    "error": "spawnSync /bin/sh ETIMEDOUT",
+    "time": "2025-12-18T22:30:07.033Z"
+  },
+  "jest-serializer-react-helmet-async": {
+    "error": "spawnSync /bin/sh ETIMEDOUT",
+    "time": "2025-12-18T22:31:11.074Z"
+  },
+  "@solana/spl-account-compression": {
+    "error": "Could not load /private/tmp/camelcost-84375-1766097124935/node_modules/@solana/spl-account-compression/dist/cjs/index.js: ENOENT: no such file or directory, open '/private/tmp/camelcost-84375-1766097124935/node_modules/@solana/spl-account-compression/dist/cjs/index.js'",
+    "time": "2025-12-18T22:32:07.268Z"
+  },
+  "lz4": {
+    "error": "../../../../../../private/tmp/camelcost-84375-1766097138653/node_modules/lz4/build/lz4.js (1:0): Illegal reassignment of import \"commonjsRequire\" in \"../../../../../../private/tmp/camelcost-84375-1766097138653/node_modules/lz4/build/lz4.js\".",
+    "time": "2025-12-18T22:32:20.300Z"
+  },
+  "@hint/hint-http-compression": {
+    "error": "Could not resolve \"../../../../hint/package.json\" from \"\u0000../../../../hint/package.json?commonjs-external\"",
+    "time": "2025-12-18T22:32:30.479Z"
+  },
+  "focus-formik-error": {
+    "error": "spawnSync /bin/sh ETIMEDOUT",
+    "time": "2025-12-18T22:33:20.991Z"
+  },
+  "formik-persist": {
+    "error": "spawnSync /bin/sh ETIMEDOUT",
+    "time": "2025-12-18T22:34:21.000Z"
+  },
+  "formik-error-focus": {
+    "error": "spawnSync /bin/sh ETIMEDOUT",
+    "time": "2025-12-18T22:35:22.572Z"
+  },
+  "formik-persist-values": {
+    "error": "spawnSync /bin/sh ETIMEDOUT",
+    "time": "2025-12-18T22:36:25.109Z"
+  },
+  "formik-pf": {
+    "error": "../../../../../../private/tmp/camelcost-84375-1766097386026/node_modules/@patternfly/react-styles/css/components/Popper/Popper.css (1:0): Expression expected (Note that you need plugins to import files that are not JavaScript)",
+    "time": "2025-12-18T22:36:36.595Z"
+  },
+  "@hookform/resolvers": {
+    "error": "spawnSync /bin/sh ETIMEDOUT",
+    "time": "2025-12-18T22:37:40.287Z"
+  },
+  "@trendcapital/react-hook-form-mantine": {
+    "error": "spawnSync /bin/sh ETIMEDOUT",
+    "time": "2025-12-18T22:38:40.982Z"
+  },
+  "@kubb/swagger-swr": {
+    "error": "../../../../../../private/tmp/camelcost-84375-1766097656529/node_modules/find-up/index.js (3:8): \"toPath\" is not exported by \"../../../../../../private/tmp/camelcost-84375-1766097656529/node_modules/unicorn-magic/default.js\", imported by \"../../../../../../private/tmp/camelcost-84375-1766097656529/node_modules/find-up/index.js\".",
+    "time": "2025-12-18T22:41:06.324Z"
+  },
+  "nestjs-i18n": {
+    "error": "../../../../../../private/tmp/camelcost-84375-1766097705537/node_modules/fsevents/fsevents.node (1:0): Unexpected character '�' (Note that you need plugins to import files that are not JavaScript)",
+    "time": "2025-12-18T22:41:47.960Z"
+  },
+  "i18next-cli": {
+    "error": "../../../../../../private/tmp/camelcost-84375-1766097743596/node_modules/@swc/core-darwin-arm64/swc.darwin-arm64.node (1:0): Unexpected character '�' (Note that you need plugins to import files that are not JavaScript)",
+    "time": "2025-12-18T22:42:32.673Z"
+  },
+  "react-intl-formatted-duration": {
+    "error": "spawnSync /bin/sh ETIMEDOUT",
+    "time": "2025-12-18T22:44:15.984Z"
+  },
+  "react-intl-phraseapp": {
+    "error": "spawnSync /bin/sh ETIMEDOUT",
+    "time": "2025-12-18T22:45:20.183Z"
+  },
+  "react-native-pie-chart": {
+    "error": "Expected 'from', got 'typeOf' in /private/tmp/camelcost-84375-1766098023665/node_modules/react-native/index.js",
+    "time": "2025-12-18T22:47:24.692Z"
+  },
+  "svelte-chartjs": {
+    "error": "../../../../../../private/tmp/camelcost-84375-1766098045877/node_modules/svelte-chartjs/dist/Chart.svelte (1:0): Expression expected (Note that you need plugins to import files that are not JavaScript)",
+    "time": "2025-12-18T22:47:26.351Z"
+  },
+  "svelte5-chartjs": {
+    "error": "../../../../../../private/tmp/camelcost-84375-1766098053639/node_modules/svelte5-chartjs/dist/Pie.svelte (1:0): Expression expected (Note that you need plugins to import files that are not JavaScript)",
+    "time": "2025-12-18T22:47:35.454Z"
+  },
+  "vue-bulma-chartjs": {
+    "error": "../../../../../../private/tmp/camelcost-84375-1766098057299/node_modules/vue-bulma-chartjs/src/Chartjs.vue (1:0): Expression expected (Note that you need plugins to import files that are not JavaScript)",
+    "time": "2025-12-18T22:47:38.592Z"
+  },
+  "@cereon/recharts": {
+    "error": "../../../../../../private/tmp/camelcost-84375-1766098101559/node_modules/@cereon/recharts/dist/ui/styles/globals.css (1:1): Expected ident (Note that you need plugins to import files that are not JavaScript)",
+    "time": "2025-12-18T22:48:25.412Z"
+  },
+  "recharts-to-svg": {
+    "error": "../../../../../../private/tmp/camelcost-84375-1766098104745/node_modules/recharts-to-svg/dist/index.js (4:7): \"default\" is not exported by \"../../../../../../private/tmp/camelcost-84375-1766098104745/node_modules/recharts/es6/index.js\", imported by \"../../../../../../private/tmp/camelcost-84375-1766098104745/node_modules/recharts-to-svg/dist/index.js\".",
+    "time": "2025-12-18T22:48:33.882Z"
+  },
+  "ngx-echarts": {
+    "error": "spawnSync /bin/sh ETIMEDOUT",
+    "time": "2025-12-18T22:50:29.794Z"
+  },
+  "echarts-liquidfill": {
+    "error": "Could not load /private/tmp/camelcost-84375-1766098229783/node_modules/echarts/lib/util/number (imported by ../../../../../../private/tmp/camelcost-84375-1766098229783/node_modules/echarts-liquidfill/src/liquidFillView.js): ENOENT: no such file or directory, open '/private/tmp/camelcost-84375-1766098229783/node_modules/echarts/lib/util/number'",
+    "time": "2025-12-18T22:50:30.613Z"
+  },
+  "@wuba/react-native-echarts": {
+    "error": "Expected 'from', got 'typeOf' in /private/tmp/camelcost-84375-1766098230272/node_modules/react-native/index.js",
+    "time": "2025-12-18T22:50:32.472Z"
+  },
+  "nuxt-echarts": {
+    "error": "spawnSync /bin/sh ETIMEDOUT",
+    "time": "2025-12-18T22:51:31.576Z"
+  },
+  "echarts-gl": {
+    "error": "Could not load /private/tmp/camelcost-84375-1766098291575/node_modules/zrender/lib/animation/requestAnimationFrame (imported by ../../../../../../private/tmp/camelcost-84375-1766098291575/node_modules/echarts-gl/lib/core/LayerGL.js): ENOENT: no such file or directory, open '/private/tmp/camelcost-84375-1766098291575/node_modules/zrender/lib/animation/requestAnimationFrame'",
+    "time": "2025-12-18T22:51:34.298Z"
+  },
+  "@ckeditor/ckeditor5-table": {
+    "error": "../../../../../../private/tmp/camelcost-84375-1766098320464/node_modules/@ckeditor/ckeditor5-table/theme/formrow.css (6:0): Expression expected (Note that you need plugins to import files that are not JavaScript)",
+    "time": "2025-12-18T22:52:03.682Z"
+  },
+  "@tiptap/extension-table-header": {
+    "error": "spawnSync /bin/sh ETIMEDOUT",
+    "time": "2025-12-18T22:53:02.265Z"
+  },
+  "@tiptap/extension-table-row": {
+    "error": "spawnSync /bin/sh ETIMEDOUT",
+    "time": "2025-12-18T22:54:02.267Z"
+  },
+  "@tiptap/extension-table-cell": {
+    "error": "spawnSync /bin/sh ETIMEDOUT",
+    "time": "2025-12-18T22:55:02.828Z"
+  },
+  "@ag-grid-community/styles": {
+    "error": "../../../../../../private/tmp/camelcost-84375-1766098532153/node_modules/@ag-grid-community/styles/_index.scss (13:25): Expected ';', '}' or <eof> (Note that you need plugins to import files that are not JavaScript)",
+    "time": "2025-12-18T22:55:35.670Z"
+  },
+  "@ag-grid-community/angular": {
+    "error": "spawnSync /bin/sh ETIMEDOUT",
+    "time": "2025-12-18T22:56:39.505Z"
+  },
+  "ag-grid-vue": {
+    "error": "spawnSync /bin/sh ETIMEDOUT",
+    "time": "2025-12-18T22:57:39.509Z"
+  },
+  "@ag-grid-community/vue": {
+    "error": "spawnSync /bin/sh ETIMEDOUT",
+    "time": "2025-12-18T22:58:46.815Z"
+  },
+  "tanstack-table-search-params": {
+    "error": "spawnSync /bin/sh ETIMEDOUT",
+    "time": "2025-12-18T22:59:53.034Z"
+  },
+  "tanstack-table-header-rowspan": {
+    "error": "spawnSync /bin/sh ETIMEDOUT",
+    "time": "2025-12-18T23:00:53.611Z"
+  },
+  "@shadowfax-tech/table": {
+    "error": "../../../../../../private/tmp/camelcost-84375-1766098873310/node_modules/@shadowfax-tech/table/dist/table.module.scss (14:92): Expected ';', '}' or <eof> (Note that you need plugins to import files that are not JavaScript)",
+    "time": "2025-12-18T23:01:15.134Z"
+  },
+  "@ryniaubenpm/quae-voluptatum-alias": {
+    "error": "Command failed: bun add @ryniaubenpm/quae-voluptatum-alias --ignore-scripts 2>/dev/null",
+    "time": "2025-12-18T23:01:16.561Z"
+  },
+  "@ryniaubenpm/quod-deserunt-quae": {
+    "error": "Command failed: bun add @ryniaubenpm/quod-deserunt-quae --ignore-scripts 2>/dev/null",
+    "time": "2025-12-18T23:01:17.552Z"
+  },
+  "@omegion1npm/cupiditate-accusantium-totam": {
+    "error": "Command failed: bun add @omegion1npm/cupiditate-accusantium-totam --ignore-scripts 2>/dev/null",
+    "time": "2025-12-18T23:01:19.414Z"
+  },
+  "@ryniaubenpm/exercitationem-non-voluptas": {
+    "error": "Command failed: bun add @ryniaubenpm/exercitationem-non-voluptas --ignore-scripts 2>/dev/null",
+    "time": "2025-12-18T23:01:20.368Z"
+  },
+  "@ryniaubenpm/rerum-vitae-quo": {
+    "error": "Command failed: bun add @ryniaubenpm/rerum-vitae-quo --ignore-scripts 2>/dev/null",
+    "time": "2025-12-18T23:01:21.998Z"
+  },
+  "@ckeditor/ckeditor5-editor-balloon": {
+    "error": "../../../../../../private/tmp/camelcost-84375-1766098971662/node_modules/@ckeditor/ckeditor5-engine/theme/renderer.css (7:0): Expression expected (Note that you need plugins to import files that are not JavaScript)",
+    "time": "2025-12-18T23:02:54.825Z"
+  },
+  "@ckeditor/ckeditor5-editor-inline": {
+    "error": "../../../../../../private/tmp/camelcost-84375-1766098973570/node_modules/@ckeditor/ckeditor5-editor-inline/theme/inlineeditor.css (6:0): Expression expected (Note that you need plugins to import files that are not JavaScript)",
+    "time": "2025-12-18T23:02:56.349Z"
+  },
+  "@ckeditor/ckeditor5-editor-decoupled": {
+    "error": "../../../../../../private/tmp/camelcost-84375-1766098973013/node_modules/@ckeditor/ckeditor5-ui/theme/components/arialiveannouncer/arialiveannouncer.css (6:0): Expression expected (Note that you need plugins to import files that are not JavaScript)",
+    "time": "2025-12-18T23:02:57.779Z"
+  },
+  "@ckeditor/ckeditor5-editor-classic": {
+    "error": "../../../../../../private/tmp/camelcost-84375-1766098974849/node_modules/@ckeditor/ckeditor5-editor-classic/theme/classiceditor.css (6:0): Expression expected (Note that you need plugins to import files that are not JavaScript)",
+    "time": "2025-12-18T23:02:58.680Z"
+  },
+  "monaco-languageclient": {
+    "error": "../../../../../../private/tmp/camelcost-84375-1766098981103/node_modules/@codingame/monaco-vscode-api/vscode/src/vs/editor/contrib/peekView/browser/media/peekViewWidget.css (6:0): Expression expected (Note that you need plugins to import files that are not JavaScript)",
+    "time": "2025-12-18T23:03:14.496Z"
+  },
+  "monaco-editor-webpack-plugin": {
+    "error": "[plugin json] ../../../../../../private/tmp/camelcost-84375-1766098991937/node_modules/webpack/schemas/WebpackOptions.json: Could not parse JSON file",
+    "time": "2025-12-18T23:03:15.787Z"
+  },
+  "monaco-graphql": {
+    "error": "../../../../../../private/tmp/camelcost-84375-1766098997040/node_modules/monaco-editor/esm/vs/editor/contrib/bracketMatching/browser/bracketMatching.css (6:0): Expression expected (Note that you need plugins to import files that are not JavaScript)",
+    "time": "2025-12-18T23:03:20.285Z"
+  },
+  "@codingame/monaco-vscode-api": {
+    "error": "../../../../../../private/tmp/camelcost-84375-1766098997711/node_modules/@codingame/monaco-vscode-api/vscode/src/vs/editor/contrib/links/browser/links.css (5:0): Expression expected (Note that you need plugins to import files that are not JavaScript)",
+    "time": "2025-12-18T23:03:24.585Z"
+  },
+  "slate-react-placeholder": {
+    "error": "spawnSync /bin/sh ETIMEDOUT",
+    "time": "2025-12-18T23:06:43.663Z"
+  },
+  "vue3-quill": {
+    "error": "../../../../../../private/tmp/camelcost-84375-1766099247391/node_modules/vue3-quill/src/editor.vue (1:0): Expression expected (Note that you need plugins to import files that are not JavaScript)",
+    "time": "2025-12-18T23:07:28.486Z"
+  },
+  "@tiptap/extension-document": {
+    "error": "spawnSync /bin/sh ETIMEDOUT",
+    "time": "2025-12-18T23:09:19.858Z"
+  },
+  "@tiptap/extension-italic": {
+    "error": "spawnSync /bin/sh ETIMEDOUT",
+    "time": "2025-12-18T23:10:19.876Z"
+  },
+  "@tiptap/extension-strike": {
+    "error": "spawnSync /bin/sh ETIMEDOUT",
+    "time": "2025-12-18T23:11:19.889Z"
+  },
+  "ngx-plyr": {
+    "error": "spawnSync /bin/sh ETIMEDOUT",
+    "time": "2025-12-18T23:14:37.411Z"
+  },
+  "@atom-platform/ngx-plyr": {
+    "error": "spawnSync /bin/sh ETIMEDOUT",
+    "time": "2025-12-18T23:15:39.248Z"
+  },
+  "solid-plyr": {
+    "error": "../../../../../../private/tmp/camelcost-84375-1766099744934/node_modules/solid-plyr/dist/esm/production/index.jsx (24:9): Expression expected (Note that you need plugins to import files that are not JavaScript)",
+    "time": "2025-12-18T23:15:45.731Z"
+  },
+  "@makiwin/ngx-plyr": {
+    "error": "spawnSync /bin/sh ETIMEDOUT",
+    "time": "2025-12-18T23:16:45.544Z"
+  },
+  "@splidejs/svelte-splide": {
+    "error": "../../../../../../private/tmp/camelcost-84375-1766099875950/node_modules/@splidejs/svelte-splide/components/SplideSlide/SplideSlide.svelte (1:0): Expression expected (Note that you need plugins to import files that are not JavaScript)",
+    "time": "2025-12-18T23:17:56.493Z"
+  },
+  "react-native-modal": {
+    "error": "Expected 'from', got 'typeOf' in /private/tmp/camelcost-84375-1766099883603/node_modules/react-native/index.js",
+    "time": "2025-12-18T23:18:06.443Z"
+  },
+  "@leafygreen-ui/modal": {
+    "error": "spawnSync /bin/sh ETIMEDOUT",
+    "time": "2025-12-18T23:19:11.149Z"
+  },
+  "@leafygreen-ui/marketing-modal": {
+    "error": "spawnSync /bin/sh ETIMEDOUT",
+    "time": "2025-12-18T23:20:23.423Z"
+  },
+  "@leafygreen-ui/confirmation-modal": {
+    "error": "spawnSync /bin/sh ETIMEDOUT",
+    "time": "2025-12-18T23:21:23.972Z"
+  },
+  "@react-navigation/drawer": {
+    "error": "../../../../../../private/tmp/camelcost-84375-1766100101196/node_modules/@react-navigation/drawer/lib/module/views/assets/toggle-drawer-icon.png (1:0): Unexpected character '�' (Note that you need plugins to import files that are not JavaScript)",
+    "time": "2025-12-18T23:21:43.850Z"
+  },
+  "react-native-drawer-layout": {
+    "error": "Expected 'from', got 'typeOf' in /private/tmp/camelcost-84375-1766100105516/node_modules/react-native/index.js",
+    "time": "2025-12-18T23:21:46.485Z"
+  },
+  "react-native-drawer": {
+    "error": "Expression expected in /private/tmp/camelcost-84375-1766100108449/node_modules/react-native-drawer/index.js",
+    "time": "2025-12-18T23:21:49.147Z"
+  },
+  "@leafygreen-ui/drawer": {
+    "error": "spawnSync /bin/sh ETIMEDOUT",
+    "time": "2025-12-18T23:22:53.476Z"
+  },
+  "@react-native-community/push-notification-ios": {
+    "error": "Expected ',', got '{' in /private/tmp/camelcost-84375-1766100226378/node_modules/@react-native-community/push-notification-ios/js/index.js",
+    "time": "2025-12-18T23:23:48.114Z"
+  },
+  "@progress/kendo-angular-notification": {
+    "error": "spawnSync /bin/sh ETIMEDOUT",
+    "time": "2025-12-18T23:25:02.991Z"
+  },
+  "sonner-native": {
+    "error": "Expected 'from', got 'typeOf' in /private/tmp/camelcost-84375-1766100302988/node_modules/react-native/index.js",
+    "time": "2025-12-18T23:25:04.760Z"
+  },
+  "ngx-sonner": {
+    "error": "spawnSync /bin/sh ETIMEDOUT",
+    "time": "2025-12-18T23:42:56.440Z"
+  },
+  "solid-sonner": {
+    "error": "Command failed: bun add solid-sonner --ignore-scripts 2>/dev/null",
+    "time": "2025-12-18T23:42:56.891Z"
+  },
+  "vuetify-sonner": {
+    "error": "Command failed: bun add vuetify-sonner --ignore-scripts 2>/dev/null",
+    "time": "2025-12-18T23:42:56.935Z"
+  },
+  "vanilla-sonner": {
+    "error": "Command failed: bun add vanilla-sonner --ignore-scripts 2>/dev/null",
+    "time": "2025-12-18T23:42:57.746Z"
+  },
+  "qwik-sonner": {
+    "error": "Command failed: bun add qwik-sonner --ignore-scripts 2>/dev/null",
+    "time": "2025-12-18T23:42:57.778Z"
+  },
+  "sonner-solid": {
+    "error": "Command failed: bun add sonner-solid --ignore-scripts 2>/dev/null",
+    "time": "2025-12-18T23:42:57.802Z"
+  },
+  "@cookbookdev/sonner": {
+    "error": "Command failed: bun add @cookbookdev/sonner --ignore-scripts 2>/dev/null",
+    "time": "2025-12-18T23:42:57.826Z"
+  },
+  "sonner-ssr": {
+    "error": "Command failed: bun add sonner-ssr --ignore-scripts 2>/dev/null",
+    "time": "2025-12-18T23:42:57.848Z"
+  },
+  "@hoppscotch/vue-sonner": {
+    "error": "Command failed: bun add @hoppscotch/vue-sonner --ignore-scripts 2>/dev/null",
+    "time": "2025-12-18T23:42:57.869Z"
+  },
+  "wc-toast": {
+    "error": "Command failed: bun add wc-toast --ignore-scripts 2>/dev/null",
+    "time": "2025-12-18T23:42:58.431Z"
+  },
+  "react-hot-toast-magic": {
+    "error": "Command failed: bun add react-hot-toast-magic --ignore-scripts 2>/dev/null",
+    "time": "2025-12-18T23:42:58.466Z"
+  },
+  "@aurory/react-hot-toast": {
+    "error": "Command failed: bun add @aurory/react-hot-toast --ignore-scripts 2>/dev/null",
+    "time": "2025-12-18T23:42:58.491Z"
+  },
+  "@radix-ui/react-toast": {
+    "error": "Command failed: bun add @radix-ui/react-toast --ignore-scripts 2>/dev/null",
+    "time": "2025-12-18T23:42:58.514Z"
+  },
+  "@backpackapp-io/react-native-toast": {
+    "error": "Command failed: bun add @backpackapp-io/react-native-toast --ignore-scripts 2>/dev/null",
+    "time": "2025-12-18T23:42:58.537Z"
+  },
+  "react-toast-notifications": {
+    "error": "Command failed: bun add react-toast-notifications --ignore-scripts 2>/dev/null",
+    "time": "2025-12-18T23:42:58.556Z"
+  },
+  "react-hot-toast-vxt": {
+    "error": "Command failed: bun add react-hot-toast-vxt --ignore-scripts 2>/dev/null",
+    "time": "2025-12-18T23:42:59.106Z"
+  },
+  "@codingscape/react-hot-toast": {
+    "error": "Command failed: bun add @codingscape/react-hot-toast --ignore-scripts 2>/dev/null",
+    "time": "2025-12-18T23:42:59.137Z"
+  },
+  "@armincerf/react-toast": {
+    "error": "Command failed: bun add @armincerf/react-toast --ignore-scripts 2>/dev/null",
+    "time": "2025-12-18T23:42:59.165Z"
+  },
+  "@minax/react-hot-toast": {
+    "error": "Command failed: bun add @minax/react-hot-toast --ignore-scripts 2>/dev/null",
+    "time": "2025-12-18T23:42:59.193Z"
+  },
+  "@react-stately/toast": {
+    "error": "Command failed: bun add @react-stately/toast --ignore-scripts 2>/dev/null",
+    "time": "2025-12-18T23:42:59.215Z"
+  },
+  "react-native-toast-message": {
+    "error": "Command failed: bun add react-native-toast-message --ignore-scripts 2>/dev/null",
+    "time": "2025-12-18T23:42:59.241Z"
+  },
+  "@react-aria/toast": {
+    "error": "Command failed: bun add @react-aria/toast --ignore-scripts 2>/dev/null",
+    "time": "2025-12-18T23:42:59.799Z"
+  },
+  "@s_mart/notistack": {
+    "error": "Command failed: bun add @s_mart/notistack --ignore-scripts 2>/dev/null",
+    "time": "2025-12-18T23:42:59.828Z"
+  },
+  "notistack-v2-maintained": {
+    "error": "Command failed: bun add notistack-v2-maintained --ignore-scripts 2>/dev/null",
+    "time": "2025-12-18T23:42:59.852Z"
+  },
+  "notistack-next": {
+    "error": "Command failed: bun add notistack-next --ignore-scripts 2>/dev/null",
+    "time": "2025-12-18T23:42:59.873Z"
+  },
+  "notistack-mod": {
+    "error": "Command failed: bun add notistack-mod --ignore-scripts 2>/dev/null",
+    "time": "2025-12-18T23:42:59.894Z"
+  },
+  "react-notistack": {
+    "error": "Command failed: bun add react-notistack --ignore-scripts 2>/dev/null",
+    "time": "2025-12-18T23:42:59.914Z"
+  },
+  "@assystant/notistack": {
+    "error": "Command failed: bun add @assystant/notistack --ignore-scripts 2>/dev/null",
+    "time": "2025-12-18T23:43:00.444Z"
+  },
+  "asma-ui-notistack": {
+    "error": "Command failed: bun add asma-ui-notistack --ignore-scripts 2>/dev/null",
+    "time": "2025-12-18T23:43:00.464Z"
+  },
+  "done-pop": {
+    "error": "Command failed: bun add done-pop --ignore-scripts 2>/dev/null",
+    "time": "2025-12-18T23:43:00.483Z"
+  },
+  "@mindk/react-material-snackbars": {
+    "error": "Command failed: bun add @mindk/react-material-snackbars --ignore-scripts 2>/dev/null",
+    "time": "2025-12-18T23:43:00.503Z"
+  },
+  "my-notistack-fork": {
+    "error": "Command failed: bun add my-notistack-fork --ignore-scripts 2>/dev/null",
+    "time": "2025-12-18T23:43:00.522Z"
+  },
+  "@durrtagnan/notistack": {
+    "error": "Command failed: bun add @durrtagnan/notistack --ignore-scripts 2>/dev/null",
+    "time": "2025-12-18T23:43:00.547Z"
+  },
+  "notistack-sc": {
+    "error": "Command failed: bun add notistack-sc --ignore-scripts 2>/dev/null",
+    "time": "2025-12-18T23:43:01.087Z"
+  },
+  "@b1zzu/notistack": {
+    "error": "Command failed: bun add @b1zzu/notistack --ignore-scripts 2>/dev/null",
+    "time": "2025-12-18T23:43:01.112Z"
+  },
+  "@gapstack/react-imperative-render": {
+    "error": "Command failed: bun add @gapstack/react-imperative-render --ignore-scripts 2>/dev/null",
+    "time": "2025-12-18T23:43:01.135Z"
+  },
+  "virtual": {
+    "error": "Command failed: bun add virtual --ignore-scripts 2>/dev/null",
+    "time": "2025-12-18T23:43:01.153Z"
+  },
+  "rc-virtual-list": {
+    "error": "Command failed: bun add rc-virtual-list --ignore-scripts 2>/dev/null",
+    "time": "2025-12-18T23:43:01.172Z"
+  },
+  "@rollup/plugin-virtual": {
+    "error": "Command failed: bun add @rollup/plugin-virtual --ignore-scripts 2>/dev/null",
+    "time": "2025-12-18T23:43:01.192Z"
+  },
+  "lowlight": {
+    "error": "Command failed: bun add lowlight --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:00:55.659Z"
+  },
+  "@ts-common/virtual-fs": {
+    "error": "Command failed: bun add @ts-common/virtual-fs --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:00:55.724Z"
+  },
+  "vfile": {
+    "error": "Command failed: bun add vfile --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:00:55.755Z"
+  },
+  "@rc-component/virtual-list": {
+    "error": "Command failed: bun add @rc-component/virtual-list --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:00:55.789Z"
+  },
+  "ng-table-virtual-scroll": {
+    "error": "Command failed: bun add ng-table-virtual-scroll --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:00:55.825Z"
+  },
+  "@iharbeck/ngx-virtual-scroller": {
+    "error": "Command failed: bun add @iharbeck/ngx-virtual-scroller --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:00:55.863Z"
+  },
+  "prosemirror-virtual-cursor": {
+    "error": "Command failed: bun add prosemirror-virtual-cursor --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:00:56.427Z"
+  },
+  "refractor": {
+    "error": "Command failed: bun add refractor --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:00:56.462Z"
+  },
+  "@types/virtual-dom": {
+    "error": "Command failed: bun add @types/virtual-dom --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:00:56.488Z"
+  },
+  "@types/react-virtualized": {
+    "error": "Command failed: bun add @types/react-virtualized --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:00:56.522Z"
+  },
+  "@react-native-mac/virtualized-lists": {
+    "error": "Command failed: bun add @react-native-mac/virtualized-lists --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:00:56.545Z"
+  },
+  "esbuild-plugin-react-virtualized": {
+    "error": "Command failed: bun add esbuild-plugin-react-virtualized --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:00:56.566Z"
+  },
+  "@react-native-tvos/virtualized-lists": {
+    "error": "Command failed: bun add @react-native-tvos/virtualized-lists --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:00:57.129Z"
+  },
+  "react-select-virtualized": {
+    "error": "Command failed: bun add react-select-virtualized --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:00:57.161Z"
+  },
+  "react-virtualized-tree": {
+    "error": "Command failed: bun add react-virtualized-tree --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:00:57.185Z"
+  },
+  "@react-native-macos/virtualized-lists": {
+    "error": "Command failed: bun add @react-native-macos/virtualized-lists --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:00:57.206Z"
+  },
+  "virtualized": {
+    "error": "Command failed: bun add virtualized --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:00:57.226Z"
+  },
+  "@types/react-virtualized-select": {
+    "error": "Command failed: bun add @types/react-virtualized-select --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:00:57.245Z"
+  },
+  "virtualizedtableforantd4": {
+    "error": "Command failed: bun add virtualizedtableforantd4 --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:00:57.810Z"
+  },
+  "react-virtualized-sectionlist": {
+    "error": "Command failed: bun add react-virtualized-sectionlist --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:00:57.841Z"
+  },
+  "react-syntax-highlighter-virtualized-renderer": {
+    "error": "Command failed: bun add react-syntax-highlighter-virtualized-renderer --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:00:57.863Z"
+  },
+  "react-dynamic-virtual-scroll": {
+    "error": "Command failed: bun add react-dynamic-virtual-scroll --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:00:57.884Z"
+  },
+  "@types/react-virtual-keyboard": {
+    "error": "Command failed: bun add @types/react-virtual-keyboard --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:00:57.906Z"
+  },
+  "react-virtual-router": {
+    "error": "Command failed: bun add react-virtual-router --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:00:57.928Z"
+  },
+  "react-fluid-table": {
+    "error": "Command failed: bun add react-fluid-table --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:00:58.489Z"
+  },
+  "react-virtualized-compat": {
+    "error": "Command failed: bun add react-virtualized-compat --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:00:58.521Z"
+  },
+  "react-virtual-dynamic-list": {
+    "error": "Command failed: bun add react-virtual-dynamic-list --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:00:58.546Z"
+  },
+  "@biorate/react-virtual-table": {
+    "error": "Command failed: bun add @biorate/react-virtual-table --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:00:58.568Z"
+  },
+  "react-virtual-checkbox-tree": {
+    "error": "Command failed: bun add react-virtual-checkbox-tree --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:00:58.589Z"
+  },
+  "react-virtual-list": {
+    "error": "Command failed: bun add react-virtual-list --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:00:58.608Z"
+  },
+  "@alephpiece/rc-virtual-list": {
+    "error": "Command failed: bun add @alephpiece/rc-virtual-list --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:00:59.165Z"
+  },
+  "@types/af-utils__react-virtual-headless": {
+    "error": "Command failed: bun add @types/af-utils__react-virtual-headless --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:00:59.191Z"
+  },
+  "infinite": {
+    "error": "Command failed: bun add infinite --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:00:59.211Z"
+  },
+  "ngx-infinite-scroll": {
+    "error": "Command failed: bun add ngx-infinite-scroll --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:00:59.231Z"
+  },
+  "@types/react-infinite-scroller": {
+    "error": "Command failed: bun add @types/react-infinite-scroller --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:00:59.250Z"
+  },
+  "infinite-viewer": {
+    "error": "Command failed: bun add infinite-viewer --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:00:59.269Z"
+  },
+  "v3-infinite-loading": {
+    "error": "Command failed: bun add v3-infinite-loading --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:00:59.801Z"
+  },
+  "vue-infinite-loading": {
+    "error": "Command failed: bun add vue-infinite-loading --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:00:59.826Z"
+  },
+  "ng-infinite-scroll": {
+    "error": "Command failed: bun add ng-infinite-scroll --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:00:59.848Z"
+  },
+  "react-infinite-scroll-hook": {
+    "error": "Command failed: bun add react-infinite-scroll-hook --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:00:59.870Z"
+  },
+  "@stdlib/math-base-assert-is-infinite": {
+    "error": "Command failed: bun add @stdlib/math-base-assert-is-infinite --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:00:59.890Z"
+  },
+  "@infinite-table/infinite-react": {
+    "error": "Command failed: bun add @infinite-table/infinite-react --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:00:59.910Z"
+  },
+  "vue-infinite-scroll": {
+    "error": "Command failed: bun add vue-infinite-scroll --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:01:00.472Z"
+  },
+  "el-table-infinite-scroll": {
+    "error": "Command failed: bun add el-table-infinite-scroll --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:01:00.503Z"
+  },
+  "scroll": {
+    "error": "Command failed: bun add scroll --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:01:00.527Z"
+  },
+  "react-remove-scroll": {
+    "error": "Command failed: bun add react-remove-scroll --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:01:00.549Z"
+  },
+  "react-remove-scroll-bar": {
+    "error": "Command failed: bun add react-remove-scroll-bar --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:01:00.572Z"
+  },
+  "@zag-js/scroll-snap": {
+    "error": "Command failed: bun add @zag-js/scroll-snap --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:01:00.591Z"
+  },
+  "@types/react-scroll": {
+    "error": "Command failed: bun add @types/react-scroll --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:16:34.757Z"
+  },
+  "@radix-ui/react-scroll-area": {
+    "error": "Command failed: bun add @radix-ui/react-scroll-area --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:16:34.806Z"
+  },
+  "scroll-behavior": {
+    "error": "Command failed: bun add scroll-behavior --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:16:34.854Z"
+  },
+  "@zag-js/remove-scroll": {
+    "error": "Command failed: bun add @zag-js/remove-scroll --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:16:34.877Z"
+  },
+  "react-indiana-drag-scroll": {
+    "error": "Command failed: bun add react-indiana-drag-scroll --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:16:34.898Z"
+  },
+  "dom-scroll-into-view": {
+    "error": "Command failed: bun add dom-scroll-into-view --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:16:34.925Z"
+  },
+  "scroll-smooth": {
+    "error": "Command failed: bun add scroll-smooth --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:16:35.523Z"
+  },
+  "intersection": {
+    "error": "Command failed: bun add intersection --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:16:35.555Z"
+  },
+  "path-intersection": {
+    "error": "Command failed: bun add path-intersection --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:16:35.578Z"
+  },
+  "intersection-observer-admin": {
+    "error": "Command failed: bun add intersection-observer-admin --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:16:35.599Z"
+  },
+  "react-native-intersection-observer": {
+    "error": "Command failed: bun add react-native-intersection-observer --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:16:35.619Z"
+  },
+  "@researchgate/react-intersection-observer": {
+    "error": "Command failed: bun add @researchgate/react-intersection-observer --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:16:35.639Z"
+  },
+  "@heroui/use-intersection-observer": {
+    "error": "Command failed: bun add @heroui/use-intersection-observer --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:16:36.197Z"
+  },
+  "fast_array_intersect": {
+    "error": "Command failed: bun add fast_array_intersect --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:16:36.232Z"
+  },
+  "semver-intersect": {
+    "error": "Command failed: bun add semver-intersect --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:16:36.256Z"
+  },
+  "@ng-web-apis/intersection-observer": {
+    "error": "Command failed: bun add @ng-web-apis/intersection-observer --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:16:36.277Z"
+  },
+  "box-intersect": {
+    "error": "Command failed: bun add box-intersect --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:16:36.297Z"
+  },
+  "@nextui-org/use-intersection-observer": {
+    "error": "Command failed: bun add @nextui-org/use-intersection-observer --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:16:36.325Z"
+  },
+  "polybooljs": {
+    "error": "Command failed: bun add polybooljs --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:16:36.894Z"
+  },
+  "dufour-peyton-intersection": {
+    "error": "Command failed: bun add dufour-peyton-intersection --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:16:36.924Z"
+  },
+  "polyclip-ts": {
+    "error": "Command failed: bun add polyclip-ts --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:16:36.952Z"
+  },
+  "animation": {
+    "error": "Command failed: bun add animation --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:16:36.978Z"
+  },
+  "css-animation": {
+    "error": "Command failed: bun add css-animation --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:16:37.001Z"
+  },
+  "@motionone/animation": {
+    "error": "Command failed: bun add @motionone/animation --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:16:37.023Z"
+  },
+  "@ant-design/css-animation": {
+    "error": "Command failed: bun add @ant-design/css-animation --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:16:37.581Z"
+  },
+  "d3-ease": {
+    "error": "Command failed: bun add d3-ease --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:16:37.614Z"
+  },
+  "@progress/kendo-react-animation": {
+    "error": "Command failed: bun add @progress/kendo-react-animation --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:16:37.638Z"
+  },
+  "@material/animation": {
+    "error": "Command failed: bun add @material/animation --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:16:37.661Z"
+  },
+  "@gluestack-style/animation-resolver": {
+    "error": "Command failed: bun add @gluestack-style/animation-resolver --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:16:37.683Z"
+  },
+  "@motionone/generators": {
+    "error": "Command failed: bun add @motionone/generators --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:16:37.705Z"
+  },
+  "spring": {
+    "error": "Command failed: bun add spring --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:16:38.225Z"
+  },
+  "@react-spring/core": {
+    "error": "Command failed: bun add @react-spring/core --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:16:38.241Z"
+  },
+  "@visx/react-spring": {
+    "error": "Command failed: bun add @visx/react-spring --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:16:38.262Z"
+  },
+  "cose-base": {
+    "error": "Command failed: bun add cose-base --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:16:38.281Z"
+  },
+  "react-motion": {
+    "error": "Command failed: bun add react-motion --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:16:38.301Z"
+  },
+  "tiny-spring": {
+    "error": "Command failed: bun add tiny-spring --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:16:38.320Z"
+  },
+  "react-spring-bottom-sheet": {
+    "error": "Command failed: bun add react-spring-bottom-sheet --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:16:38.860Z"
+  },
+  "spel2js": {
+    "error": "Command failed: bun add spel2js --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:16:38.879Z"
+  },
+  "@react-spring/parallax": {
+    "error": "Command failed: bun add @react-spring/parallax --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:16:38.902Z"
+  },
+  "@bluecateng/nano-spring": {
+    "error": "Command failed: bun add @bluecateng/nano-spring --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:16:38.927Z"
+  },
+  "@asyncapi/java-spring-template": {
+    "error": "Command failed: bun add @asyncapi/java-spring-template --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:16:38.951Z"
+  },
+  "rebound": {
+    "error": "Command failed: bun add rebound --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:16:38.974Z"
+  },
+  "react-spring-lightbox": {
+    "error": "Command failed: bun add react-spring-lightbox --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:16:39.512Z"
+  },
+  "@quenty/spring": {
+    "error": "Command failed: bun add @quenty/spring --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:16:39.536Z"
+  },
+  "@react-spring/shared": {
+    "error": "Command failed: bun add @react-spring/shared --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:16:39.558Z"
+  },
+  "@react-spring/animated": {
+    "error": "spawnSync /bin/sh ETIMEDOUT",
+    "time": "2025-12-19T00:32:02.490Z"
+  },
+  "@react-spring/web": {
+    "error": "Command failed: bun add @react-spring/web --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:32:02.584Z"
+  },
+  "@pixi/react-animated": {
+    "error": "Command failed: bun add @pixi/react-animated --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:32:02.620Z"
+  },
+  "react-spring-pop": {
+    "error": "Command failed: bun add react-spring-pop --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:32:03.195Z"
+  },
+  "@react-spring/konva": {
+    "error": "Command failed: bun add @react-spring/konva --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:32:03.223Z"
+  },
+  "@react-spring/zdog": {
+    "error": "Command failed: bun add @react-spring/zdog --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:32:03.246Z"
+  },
+  "test": {
+    "error": "Command failed: bun add test --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:32:03.268Z"
+  },
+  "test-exclude": {
+    "error": "Command failed: bun add test-exclude --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:32:03.288Z"
+  },
+  "@storybook/test-runner": {
+    "error": "Command failed: bun add @storybook/test-runner --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:32:03.308Z"
+  },
+  "@vscode/test-electron": {
+    "error": "Command failed: bun add @vscode/test-electron --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:32:03.858Z"
+  },
+  "@types/react-test-renderer": {
+    "error": "Command failed: bun add @types/react-test-renderer --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:32:03.882Z"
+  },
+  "buildkite-test-collector": {
+    "error": "Command failed: bun add buildkite-test-collector --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:32:03.905Z"
+  },
+  "@web/test-runner-mocha": {
+    "error": "Command failed: bun add @web/test-runner-mocha --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:32:03.928Z"
+  },
+  "yeoman-test": {
+    "error": "Command failed: bun add yeoman-test --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:32:03.948Z"
+  },
+  "@web/test-runner-core": {
+    "error": "Command failed: bun add @web/test-runner-core --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:32:03.967Z"
+  },
+  "@oclif/test": {
+    "error": "Command failed: bun add @oclif/test --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:32:04.532Z"
+  },
+  "@web/test-runner-commands": {
+    "error": "Command failed: bun add @web/test-runner-commands --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:32:04.560Z"
+  },
+  "test-value": {
+    "error": "Command failed: bun add test-value --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:32:04.592Z"
+  },
+  "@umijs/test": {
+    "error": "Command failed: bun add @umijs/test --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:32:04.614Z"
+  },
+  "testing": {
+    "error": "Command failed: bun add testing --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:32:04.634Z"
+  },
+  "@pinia/testing": {
+    "error": "Command failed: bun add @pinia/testing --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:32:04.655Z"
+  },
+  "@testing-library/vue": {
+    "error": "Command failed: bun add @testing-library/vue --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:32:05.215Z"
+  },
+  "@temporalio/testing": {
+    "error": "Command failed: bun add @temporalio/testing --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:32:05.244Z"
+  },
+  "@testing-library/svelte": {
+    "error": "Command failed: bun add @testing-library/svelte --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:32:05.272Z"
+  },
+  "eslint-plugin-testing-library": {
+    "error": "Command failed: bun add eslint-plugin-testing-library --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:32:05.296Z"
+  },
+  "@nestjs/testing": {
+    "error": "Command failed: bun add @nestjs/testing --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:32:05.317Z"
+  },
+  "@testing-library/preact": {
+    "error": "Command failed: bun add @testing-library/preact --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:32:05.341Z"
+  },
+  "mock": {
+    "error": "Command failed: bun add mock --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:32:05.860Z"
+  },
+  "jest-canvas-mock": {
+    "error": "Command failed: bun add jest-canvas-mock --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:32:05.879Z"
+  },
+  "axios-mock-adapter": {
+    "error": "Command failed: bun add axios-mock-adapter --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:32:05.898Z"
+  },
+  "mock-xmlhttprequest": {
+    "error": "Command failed: bun add mock-xmlhttprequest --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:32:05.917Z"
+  },
+  "next-router-mock": {
+    "error": "Command failed: bun add next-router-mock --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:32:05.937Z"
+  },
+  "@visx/mock-data": {
+    "error": "Command failed: bun add @visx/mock-data --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:32:05.956Z"
+  },
+  "mock-fs": {
+    "error": "Command failed: bun add mock-fs --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:32:06.519Z"
+  },
+  "jest-mock-axios": {
+    "error": "Command failed: bun add jest-mock-axios --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:32:06.551Z"
+  },
+  "@types/ioredis-mock": {
+    "error": "Command failed: bun add @types/ioredis-mock --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:32:06.575Z"
+  },
+  "@types/mock-fs": {
+    "error": "Command failed: bun add @types/mock-fs --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:32:06.597Z"
+  },
+  "@types/redux-mock-store": {
+    "error": "Command failed: bun add @types/redux-mock-store --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:32:06.618Z"
+  },
+  "faker-br": {
+    "error": "Command failed: bun add faker-br --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:32:06.640Z"
+  },
+  "zod-schema-faker": {
+    "error": "Command failed: bun add zod-schema-faker --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:32:07.196Z"
+  },
+  "@kubb/swagger-faker": {
+    "error": "Command failed: bun add @kubb/swagger-faker --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:32:07.225Z"
+  },
+  "json-schema-faker-cli": {
+    "error": "Command failed: bun add json-schema-faker-cli --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:32:07.249Z"
+  },
+  "graphql-codegen-faker-fixtures": {
+    "error": "Command failed: bun add graphql-codegen-faker-fixtures --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:32:07.271Z"
+  },
+  "@faker-js/faker": {
+    "error": "Command failed: bun add @faker-js/faker --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:32:07.291Z"
+  },
+  "faker-schema": {
+    "error": "Command failed: bun add faker-schema --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:32:07.310Z"
+  },
+  "efate-faker": {
+    "error": "Command failed: bun add efate-faker --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:47:56.568Z"
+  },
+  "cypress-fixture-faker": {
+    "error": "Command failed: bun add cypress-fixture-faker --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:47:56.633Z"
+  },
+  "@helpscout/helix": {
+    "error": "Command failed: bun add @helpscout/helix --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:47:56.675Z"
+  },
+  "nav-faker": {
+    "error": "Command failed: bun add nav-faker --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:47:56.728Z"
+  },
+  "fluse-plugin-faker": {
+    "error": "Command failed: bun add fluse-plugin-faker --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:47:56.763Z"
+  },
+  "@codegrenade/naija-faker": {
+    "error": "Command failed: bun add @codegrenade/naija-faker --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:47:56.807Z"
+  },
+  "@jaypie/fabricator": {
+    "error": "Command failed: bun add @jaypie/fabricator --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:47:57.411Z"
+  },
+  "vitest-plugin-random-seed": {
+    "error": "Command failed: bun add vitest-plugin-random-seed --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:47:57.457Z"
+  },
+  "faker-js": {
+    "error": "Command failed: bun add faker-js --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:47:57.483Z"
+  },
+  "data-faker-plus": {
+    "error": "Command failed: bun add data-faker-plus --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:47:57.507Z"
+  },
+  "@rancid/nestjs-seeder": {
+    "error": "Command failed: bun add @rancid/nestjs-seeder --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:47:57.530Z"
+  },
+  "@rbxts/faker": {
+    "error": "Command failed: bun add @rbxts/faker --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:47:57.551Z"
+  },
+  "typeorm-faker-js": {
+    "error": "Command failed: bun add typeorm-faker-js --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:47:58.112Z"
+  },
+  "liquidless-faker": {
+    "error": "Command failed: bun add liquidless-faker --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:47:58.144Z"
+  },
+  "simple-zod-faker": {
+    "error": "Command failed: bun add simple-zod-faker --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:47:58.168Z"
+  },
+  "@fakerjs/faker": {
+    "error": "Command failed: bun add @fakerjs/faker --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:47:58.190Z"
+  },
+  "@storybook/blocks": {
+    "error": "Command failed: bun add @storybook/blocks --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:47:58.213Z"
+  },
+  "@storybook/addons": {
+    "error": "Command failed: bun add @storybook/addons --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:47:58.233Z"
+  },
+  "@storybook/core": {
+    "error": "Command failed: bun add @storybook/core --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:47:58.793Z"
+  },
+  "@storybook/core-webpack": {
+    "error": "Command failed: bun add @storybook/core-webpack --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:47:58.822Z"
+  },
+  "@storybook/api": {
+    "error": "Command failed: bun add @storybook/api --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:47:58.846Z"
+  },
+  "storybook": {
+    "error": "Command failed: bun add storybook --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:47:58.866Z"
+  },
+  "@storybook/ui": {
+    "error": "Command failed: bun add @storybook/ui --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:47:58.886Z"
+  },
+  "@storybook/icons": {
+    "error": "Command failed: bun add @storybook/icons --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:47:58.906Z"
+  },
+  "@storybook/theming": {
+    "error": "Command failed: bun add @storybook/theming --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:47:59.462Z"
+  },
+  "@storybook/components": {
+    "error": "Command failed: bun add @storybook/components --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:47:59.486Z"
+  },
+  "@storybook/client-api": {
+    "error": "Command failed: bun add @storybook/client-api --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:47:59.506Z"
+  },
+  "@storybook/postinstall": {
+    "error": "Command failed: bun add @storybook/postinstall --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:47:59.525Z"
+  },
+  "@storybook/core-client": {
+    "error": "Command failed: bun add @storybook/core-client --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:47:59.544Z"
+  },
+  "@storybook/docs-mdx": {
+    "error": "Command failed: bun add @storybook/docs-mdx --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:47:59.562Z"
+  },
+  "monorepo": {
+    "error": "Command failed: bun add monorepo --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:48:00.096Z"
+  },
+  "@toptal/davinci-monorepo": {
+    "error": "Command failed: bun add @toptal/davinci-monorepo --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:48:00.120Z"
+  },
+  "@monorepo-utils/package-utils": {
+    "error": "Command failed: bun add @monorepo-utils/package-utils --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:48:00.143Z"
+  },
+  "get-monorepo-packages": {
+    "error": "Command failed: bun add get-monorepo-packages --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:48:00.164Z"
+  },
+  "eslint-plugin-monorepo-cop": {
+    "error": "Command failed: bun add eslint-plugin-monorepo-cop --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:48:00.184Z"
+  },
+  "lib0": {
+    "error": "Command failed: bun add lib0 --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:48:00.203Z"
+  },
+  "turbo-linux-64": {
+    "error": "Command failed: bun add turbo-linux-64 --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:48:00.755Z"
+  },
+  "@typescript-tools/monorepo-root": {
+    "error": "Command failed: bun add @typescript-tools/monorepo-root --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:48:00.782Z"
+  },
+  "find-workspaces": {
+    "error": "Command failed: bun add find-workspaces --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:48:00.805Z"
+  },
+  "serverless-plugin-monorepo": {
+    "error": "Command failed: bun add serverless-plugin-monorepo --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:48:00.827Z"
+  },
+  "react-native-monorepo-tools": {
+    "error": "Command failed: bun add react-native-monorepo-tools --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:48:00.847Z"
+  },
+  "react-native-monorepo-config": {
+    "error": "Command failed: bun add react-native-monorepo-config --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:48:00.867Z"
+  },
+  "turbo-linux-arm64": {
+    "error": "Command failed: bun add turbo-linux-arm64 --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:48:01.433Z"
+  },
+  "turbo-darwin-arm64": {
+    "error": "Command failed: bun add turbo-darwin-arm64 --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:48:01.469Z"
+  },
+  "@lerna/create": {
+    "error": "Command failed: bun add @lerna/create --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:48:01.494Z"
+  },
+  "@lerna-lite/init": {
+    "error": "Command failed: bun add @lerna-lite/init --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:48:01.516Z"
+  },
+  "lerna-script": {
+    "error": "Command failed: bun add lerna-script --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:48:01.539Z"
+  },
+  "@lerna-lite/core": {
+    "error": "Command failed: bun add @lerna-lite/core --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:48:01.558Z"
+  },
+  "@lerna-lite/listable": {
+    "error": "Command failed: bun add @lerna-lite/listable --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:48:30.973Z"
+  },
+  "@lerna-lite/cli": {
+    "error": "Command failed: bun add @lerna-lite/cli --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:48:31.009Z"
+  },
+  "@lerna-lite/list": {
+    "error": "Command failed: bun add @lerna-lite/list --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:48:31.052Z"
+  },
+  "@lerna-lite/npmlog": {
+    "error": "Command failed: bun add @lerna-lite/npmlog --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:48:31.075Z"
+  },
+  "@release-it-plugins/lerna-changelog": {
+    "error": "Command failed: bun add @release-it-plugins/lerna-changelog --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:48:31.101Z"
+  },
+  "@node-kit/lerna-workspace-root": {
+    "error": "Command failed: bun add @node-kit/lerna-workspace-root --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:48:31.122Z"
+  },
+  "@typescript-tools/lerna-utils": {
+    "error": "Command failed: bun add @typescript-tools/lerna-utils --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:48:31.782Z"
+  },
+  "@commitlint/config-lerna-scopes": {
+    "error": "Command failed: bun add @commitlint/config-lerna-scopes --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:48:31.809Z"
+  },
+  "lerna-projen": {
+    "error": "Command failed: bun add lerna-projen --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:48:31.834Z"
+  },
+  "@nx/devkit": {
+    "error": "Command failed: bun add @nx/devkit --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:48:31.859Z"
+  },
+  "@nx/eslint": {
+    "error": "Command failed: bun add @nx/eslint --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:48:31.884Z"
+  },
+  "@nx/node": {
+    "error": "Command failed: bun add @nx/node --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:48:31.909Z"
+  },
+  "@nx/workspace": {
+    "error": "Command failed: bun add @nx/workspace --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:48:32.459Z"
+  },
+  "@nx-tools/nx-container": {
+    "error": "Command failed: bun add @nx-tools/nx-container --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:48:32.490Z"
+  },
+  "@nx/vite": {
+    "error": "Command failed: bun add @nx/vite --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:48:32.517Z"
+  },
+  "nx-stylelint": {
+    "error": "Command failed: bun add nx-stylelint --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:48:32.541Z"
+  },
+  "@nx/linter": {
+    "error": "Command failed: bun add @nx/linter --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:48:32.583Z"
+  },
+  "@nx-go/nx-go": {
+    "error": "Command failed: bun add @nx-go/nx-go --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:48:32.606Z"
+  },
+  "@nx/web": {
+    "error": "Command failed: bun add @nx/web --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:48:33.161Z"
+  },
+  "@nx/docker": {
+    "error": "Command failed: bun add @nx/docker --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:48:33.190Z"
+  },
+  "nx-cloud": {
+    "error": "Command failed: bun add nx-cloud --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:48:33.214Z"
+  },
+  "@nx/js": {
+    "error": "Command failed: bun add @nx/js --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:48:33.238Z"
+  },
+  "@nx/webpack": {
+    "error": "Command failed: bun add @nx/webpack --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:48:33.262Z"
+  },
+  "turborepo": {
+    "error": "Command failed: bun add turborepo --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:48:33.288Z"
+  },
+  "@turbo/gen": {
+    "error": "Command failed: bun add @turbo/gen --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:48:33.849Z"
+  },
+  "turborepo-remote-cache": {
+    "error": "Command failed: bun add turborepo-remote-cache --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:48:33.880Z"
+  },
+  "eslint-plugin-turbo": {
+    "error": "Command failed: bun add eslint-plugin-turbo --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:48:33.908Z"
+  },
+  "create-turbo": {
+    "error": "Command failed: bun add create-turbo --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:48:33.948Z"
+  },
+  "@turbo/types": {
+    "error": "Command failed: bun add @turbo/types --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:48:33.973Z"
+  },
+  "cdk-turborepo-remote-cache": {
+    "error": "Command failed: bun add cdk-turborepo-remote-cache --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:48:33.998Z"
+  },
+  "turborepo-summary": {
+    "error": "Command failed: bun add turborepo-summary --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:48:34.534Z"
+  },
+  "turborepo-template-upgrade": {
+    "error": "Command failed: bun add turborepo-template-upgrade --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:48:34.564Z"
+  },
+  "@whimbrel/turborepo": {
+    "error": "Command failed: bun add @whimbrel/turborepo --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:48:34.585Z"
+  },
+  "@yeger/turbo-graph": {
+    "error": "Command failed: bun add @yeger/turbo-graph --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:48:34.605Z"
+  },
+  "@turbo/codemod": {
+    "error": "Command failed: bun add @turbo/codemod --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:48:34.625Z"
+  },
+  "@yeger/turbo-graph-ui": {
+    "error": "Command failed: bun add @yeger/turbo-graph-ui --ignore-scripts 2>/dev/null",
+    "time": "2025-12-19T00:48:34.647Z"
   }
 }

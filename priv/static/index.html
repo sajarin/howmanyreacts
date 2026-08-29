@@ -598,7 +598,8 @@
   <script>
     const REACT_SIZE = 2867; // React's production brotli size in bytes (~2.9 KB)
     const API_BASE = '/api';
-    const NPM_SEARCH = 'https://registry.npmjs.org/-/v1/search';
+    const SUGGEST_API = '/api/suggest';
+    const NPM_SEARCH = 'https://registry.npmjs.org/-/v1/search'; // Fallback
 
     let currentData = null;
     let debounceTimer = null;
@@ -939,17 +940,31 @@
       });
     }
 
-    // Search suggestions
+    // Search suggestions - uses precomputed suggestions for instant results
     async function searchPackages(query) {
-      if (!query || query.length < 2) {
+      if (!query || query.length < 1) {
         hideSuggestions();
         return;
       }
       try {
-        const res = await fetch(`${NPM_SEARCH}?text=${encodeURIComponent(query)}&size=8`);
+        // Try our precomputed suggestions first (instant, all packages have data)
+        const res = await fetch(`${SUGGEST_API}/${encodeURIComponent(query.toLowerCase())}`);
         const data = await res.json();
-        suggestions = data.objects || [];
-        renderSuggestions(query);
+
+        if (Array.isArray(data) && data.length > 0) {
+          // Our format: [{ name, version, description }]
+          // Convert to npm-like format for consistency with existing code
+          suggestions = data.map(pkg => ({ package: pkg }));
+          renderSuggestions(query);
+        } else if (query.length >= 2) {
+          // Fallback to npm search for packages we don't have
+          const npmRes = await fetch(`${NPM_SEARCH}?text=${encodeURIComponent(query)}&size=8`);
+          const npmData = await npmRes.json();
+          suggestions = npmData.objects || [];
+          renderSuggestions(query);
+        } else {
+          hideSuggestions();
+        }
       } catch (e) {
         console.error('Search failed:', e);
         hideSuggestions();
@@ -1008,8 +1023,9 @@
     $('#pkg').addEventListener('input', (e) => {
       clearTimeout(searchTimer);
       const val = e.target.value.trim();
-      if (val.length >= 2) {
-        searchTimer = setTimeout(() => searchPackages(val), 150);
+      if (val.length >= 1) {
+        // Show suggestions quickly for precomputed data
+        searchTimer = setTimeout(() => searchPackages(val), 50);
       } else {
         hideSuggestions();
       }
@@ -1050,7 +1066,7 @@
 
     $('#pkg').addEventListener('focus', () => {
       const val = $('#pkg').value.trim();
-      if (val.length >= 2 && suggestions.length > 0) {
+      if (val.length >= 1 && suggestions.length > 0) {
         $('#suggestions').classList.add('show');
       }
     });
@@ -1185,11 +1201,22 @@
       return error;
     }
 
-    // Init from URL
+    // Init from URL - use preloaded data if available
     const initialPkg = getPackageFromUrl();
     if (initialPkg) {
       $('#pkg').value = initialPkg;
-      analyze(initialPkg);
+
+      // Check for server-side preloaded data (injected by hmr_api_page_handler)
+      if (window.__PRELOAD__ && window.__PRELOAD__.data && window.__PRELOAD__.name === initialPkg) {
+        // Use preloaded data immediately - no loading state, no API call
+        const data = window.__PRELOAD__.data;
+        cache[initialPkg] = data;
+        saveCache();
+        showResult(data, true);
+      } else {
+        // No preload, fetch normally
+        analyze(initialPkg);
+      }
     }
   </script>
 </body>

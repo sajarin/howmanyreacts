@@ -1,0 +1,3 @@
+[submodule "camelcost"]
+	path = camelcost
+	url = https://github.com/sajarin/camelcost.git

@@ -1,0 +1,30 @@
+# Dependencies (installed in container)
+node_modules
+camelcost/node_modules
+
+# Git
+.git
+**/.git
+.gitignore
+.gitmodules
+
+# Build artifacts
+_build
+*.beam
+erl_crash.dump
+*.crashdump
+
+# Logs, tests, docs
+*.log
+test
+*.md
+*.sh
+.env
+.DS_Store
+
+# camelcost scratch (only need package.json, bun.lock, src/)
+camelcost/results
+camelcost/*.json
+!camelcost/package.json
+camelcost/*.erl
+camelcost/test
